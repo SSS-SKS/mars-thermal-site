@@ -41,6 +41,12 @@ next-env.d.ts
 /qa/
 *.zip
 *.tar.gz
+*.7z
+*.rar
 *.mph
 *.credential*
+credentials.json
+credentials.*.json
+/private/
+/COMSOL/
 /source/private/
