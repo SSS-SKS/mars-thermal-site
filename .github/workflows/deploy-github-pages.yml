@@ -1,0 +1,55 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare static site
+        run: |
+          mkdir -p _site
+          cp -R public/. _site/
+          cp public/mars.html _site/index.html
+          node --input-type=module <<'NODE'
+          import { readFile, writeFile } from 'node:fs/promises';
+          for (const page of ['_site/index.html', '_site/mars.html']) {
+            let html = await readFile(page, 'utf8');
+            html = html
+              .replaceAll('/vendor/three.module.js', './vendor/three.module.js')
+              .replaceAll('/vendor/OrbitControls.js', './vendor/OrbitControls.js')
+              .replaceAll('/assets/mars-viking-mdim21-4096.jpg', './assets/mars-viking-mdim21-4096.jpg');
+            await writeFile(page, html, 'utf8');
+          }
+          NODE
+          touch _site/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
