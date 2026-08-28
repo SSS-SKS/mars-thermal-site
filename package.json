@@ -7,7 +7,9 @@
   },
   "scripts": {
     "dev": "vinext dev",
-    "build": "vinext build",
+    "prepare:mars": "node scripts/build-mars-page.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "pnpm run prepare:mars && vinext build",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
   },
