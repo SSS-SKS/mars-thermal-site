@@ -189,7 +189,7 @@ async function main() {
     throw new Error('Source page has no closing head tag');
   }
 
-  const marker = '<!-- MARS SITE GENERATED BUILD: source checksum verified -->\r\n';
+  const marker = '<!-- MARS SITE GENERATED BUILD: source checksum verified -->\n';
   const marked = source.replace('</head>', `${marker}</head>`);
   const generated = transformCutaway(marked);
   await mkdir(new URL('public/', projectRoot), { recursive: true });

@@ -1,6 +1,8 @@
 {
   "sourceFile": "mars_thermal_overview_standalone (2).html",
   "algorithm": "SHA-256",
-  "sourceSha256": "D7DBDF99FEA039200052F2036E1A8E2159F790F5FE6CF917F8CA10FADE9A9057",
-  "allowedTransform": "interactive3d iframe, runtime asset paths, deployment metadata"
+  "sourceSha256": "963A758AAF7C01D549FCB8AC0412680CCA2CA22FCCB8AF0CF09F3EEFEE0067D6",
+  "allowedTransform": "interactive3d iframe, runtime asset paths, deployment metadata",
+  "originalRecordedSha256": "D7DBDF99FEA039200052F2036E1A8E2159F790F5FE6CF917F8CA10FADE9A9057",
+  "sourceSha256Scope": "Bytes of the checked-in source/mars-source.html"
 }
