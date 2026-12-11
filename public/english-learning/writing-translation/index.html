@@ -997,4 +997,119 @@ In my opinion, young people not merely enjoy the considerable chances to develop
         <div class="quiz-q"><h4>3. “红色旅游逐渐兴起”正确表达是：</h4>
           <label class="option"><input type="radio" name="q3" value="a">Red tourism has gradually gained popularity.</label>
           <label class="option"><input type="radio" name="q3" value="b">Red tourism has gradually prevailed popularity.</label>
-          <label class="option"><input type="radio" name="q3" value="c">Red tourism has been caused generally.</label>
+          <label class="option"><input type="radio" name="q3" value="c">Red tourism has been caused generally.</label>          <div class="feedback" data-feedback="q3"></div>
+        </div>
+        <div class="quiz-q"><h4>4. 中医四诊中的“问诊”对应：</h4>
+          <label class="option"><input type="radio" name="q4" value="a">public inquiry</label>
+          <label class="option"><input type="radio" name="q4" value="b">inquiry</label>
+          <label class="option"><input type="radio" name="q4" value="c">public investigation</label>
+          <div class="feedback" data-feedback="q4"></div>
+        </div>
+        <div class="quiz-q"><h4>5. “光伏组件占据全球70%以上的市场份额”正确表达是：</h4>
+          <label class="option"><input type="radio" name="q5" value="a">PV modules take in over 70%.</label>
+          <label class="option"><input type="radio" name="q5" value="b">PV modules account for over 70% of the global market.</label>
+          <label class="option"><input type="radio" name="q5" value="c">PV modules occupy over 70% of global costs.</label>
+          <div class="feedback" data-feedback="q5"></div>
+        </div>
+        <div class="quiz-q"><h4>6. “全球能源转型”正确表达是：</h4>
+          <label class="option"><input type="radio" name="q6" value="a">global weather dealing</label>
+          <label class="option"><input type="radio" name="q6" value="b">global energy change</label>
+          <label class="option"><input type="radio" name="q6" value="c">global energy transition</label>
+          <div class="feedback" data-feedback="q6"></div>
+        </div>
+        <button class="btn" type="submit" style="background:#315efb;color:#fff;border-color:#315efb;padding:9px 16px">提交答案</button>
+        <button class="btn" type="button" id="reset-quiz">重新作答</button>
+      </form>
+      <div id="score" class="score" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <div class="footer">CET-6 综合英语学习站 · 翻译与作文并行复习，优先掌握准确搭配与稳定句法。<br>本页为离线 HTML，可保存到电脑后直接用浏览器打开。</div>
+</div>
+
+<script>
+function copyBlock(id){
+  const el=document.getElementById(id);
+  if(!el)return;
+  const text=el.innerText.replace(/复制(?:译文|范文|润色稿|定稿|表达)/g,'').trim();
+  navigator.clipboard.writeText(text).then(()=>toast('已复制')).catch(()=>toast('复制失败，请手动选择文本'));
+}
+function toast(msg){
+  let t=document.getElementById('toast');
+  if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#172033;color:white;padding:9px 15px;border-radius:9px;font-size:13px;z-index:99';document.body.appendChild(t)}
+  t.textContent=msg;t.style.opacity='1';clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>t.style.opacity='0',1500);
+}
+const search=document.getElementById('search');
+search.addEventListener('input',()=>{
+  const q=search.value.trim().toLowerCase();
+  document.querySelectorAll('.searchable').forEach(el=>{
+    el.classList.toggle('hidden',q!==''&&!el.innerText.toLowerCase().includes(q));
+  });
+});
+const answers={q1:'b',q2:'b',q3:'a',q4:'b',q5:'b',q6:'c'};
+const explanations={
+ q1:'hail A as B = 将 A 誉为 B；precise 是“精确的”，precious 是“珍贵的”。',
+ q2:'impact on 是固定搭配；wildlife 表示野生动物整体。',
+ q3:'gain popularity = 逐渐受到欢迎；prevalent 是形容词，prevail 是动词。',
+ q4:'四诊中的“问”用 inquiry；public inquiry 通常指公众调查或公开听证。',
+ q5:'account for 表示“占比”；market 指市场，market share 指市场份额。',
+ q6:'energy transition 是“能源转型”；weather 指天气，climate 指气候。'
+};
+document.getElementById('quiz-form').addEventListener('submit',e=>{
+ e.preventDefault();let score=0;
+ Object.keys(answers).forEach(k=>{
+  const picked=document.querySelector('input[name="'+k+'"]:checked');
+  const fb=document.querySelector('[data-feedback="'+k+'"]');
+  if(picked&&picked.value===answers[k]){score++;fb.textContent='✓ 正确。'+explanations[k];fb.style.color='#16794b'}
+  else{fb.textContent='✕ 正确答案：'+answers[k].toUpperCase()+'。'+explanations[k];fb.style.color='#a65b08'}
+ });
+ document.getElementById('score').textContent='得分：'+score+' / 6';
+});
+document.getElementById('reset-quiz').addEventListener('click',()=>{
+ document.getElementById('quiz-form').reset();
+ document.querySelectorAll('.feedback').forEach(x=>x.textContent='');
+ document.getElementById('score').textContent='';
+});
+
+const writingAnswers={wq1:'b',wq2:'b',wq3:'c',wq4:'a',wq5:'b',wq6:'c',wq7:'a',wq8:'b',wq9:'a',wq10:'b',wq11:'b',wq12:'a',wq13:'b',wq14:'c'};
+const writingExplanations={
+ wq1:'self-discipline 是名词；be/stay 后需要形容词 self-disciplined。',
+ wq2:'have access to = 有机会获得或使用某种资源。',
+ wq3:'practical 是形容词，表示实际的、实用的；practising 是动词形式。',
+ wq4:'align A with B = 使 A 与 B 相协调。',
+ wq5:'realize self-worth = 实现自身价值；figure out 是弄清楚。',
+ wq6:'while advancing 是省略相同主语后的现在分词结构。',
+ wq7:'boast = 夸耀、吹嘘；表达“认为、相信”可用 believe 或 argue。',
+ wq8:'through collective efforts = 通过共同努力。',
+ wq9:'shape students’ character/values = 塑造学生的品格/价值观；have access to 表示获得资源或机会。',
+ wq10:'固定搭配 play a leading role in = 在……中发挥引领作用。',
+ wq11:'固定短语 in a nutshell = 简言之、总而言之。',
+ wq12:'cultivate 常与 critical thinking、creativity、good habits 搭配。',
+ wq13:'knowledge 是不可数名词，作先行词时关系从句谓语用单数 broadens。',
+ wq14:'pursue 是动词，直接接宾语；名词结构是 the pursuit of academic excellence。'
+};
+document.getElementById('writing-quiz').addEventListener('submit',e=>{
+ e.preventDefault();let score=0;
+ Object.keys(writingAnswers).forEach(k=>{
+  const picked=document.querySelector('input[name="'+k+'"]:checked');
+  const fb=document.querySelector('[data-wfeedback="'+k+'"]');
+  if(picked&&picked.value===writingAnswers[k]){score++;fb.textContent='✓ 正确。'+writingExplanations[k];fb.style.color='#16794b'}
+  else{fb.textContent='✕ 正确答案：'+writingAnswers[k].toUpperCase()+'。'+writingExplanations[k];fb.style.color='#a65b08'}
+ });
+ document.getElementById('writing-score').textContent='得分：'+score+' / 14';
+});
+document.getElementById('reset-writing-quiz').addEventListener('click',()=>{
+ document.getElementById('writing-quiz').reset();
+ document.querySelectorAll('[data-wfeedback]').forEach(x=>x.textContent='');
+ document.getElementById('writing-score').textContent='';
+});
+
+const navLinks=[...document.querySelectorAll('.nav a')];
+const sections=navLinks.map(a=>document.querySelector(a.getAttribute('href')));
+window.addEventListener('scroll',()=>{
+ let current=0;sections.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<160)current=i});
+ navLinks.forEach((a,i)=>a.classList.toggle('active',i===current));
+});
+</script>
+</body>
+</html>
