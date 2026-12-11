@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="大学英语六级综合学习站：翻译校核、作文精修、易混词辨析、核心句型、主题预测与自测训练。">
+<title>六级综合英语学习站｜翻译与作文</title>
+<style>
+:root{
+  --bg:#f5f7fb;--paper:#fff;--ink:#172033;--muted:#687386;--line:#e7ebf2;
+  --blue:#315efb;--blue-soft:#eef2ff;--teal:#087f8c;--teal-soft:#e8f7f7;
+  --amber:#a65b08;--amber-soft:#fff5e6;--green:#16794b;--green-soft:#eaf7f0;
+  --shadow:0 10px 30px rgba(24,39,75,.06);--radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--blue);text-decoration:none}
+button,input{font:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 22px 70px}
+.hero{background:linear-gradient(125deg,#14264a 0%,#2549a8 58%,#087f8c 100%);color:#fff;border-radius:24px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(255,255,255,.16);border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 34px rgba(255,255,255,.04),0 0 0 70px rgba(255,255,255,.03)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c9d7ff;font-weight:700}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:10px 0 12px;letter-spacing:-.03em}
+.hero p{margin:0;color:#e2eaff;max-width:720px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.pill{display:inline-flex;align-items:center;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.18);font-size:12px;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:16px 18px;box-shadow:var(--shadow)}
+.stat strong{font-size:25px;display:block;line-height:1.25}
+.stat span{font-size:12px;color:var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(245,247,251,.92);backdrop-filter:blur(12px);padding:10px 0 12px;margin-bottom:18px;border-bottom:1px solid rgba(231,235,242,.8)}
+.nav{display:flex;gap:7px;overflow:auto;padding-bottom:2px}
+.nav a{white-space:nowrap;color:#4e5b70;padding:8px 12px;border-radius:10px;font-size:13px;font-weight:650}
+.nav a:hover,.nav a.active{background:var(--blue-soft);color:var(--blue)}
+.search-row{display:flex;gap:10px;margin-top:10px}
+.search{width:100%;border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 13px;outline:none}
+.search:focus{border-color:#9aaeff;box-shadow:0 0 0 3px #eef2ff}
+section{scroll-margin-top:110px;margin-top:30px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:14px}
+.kicker{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h2{font-size:23px;line-height:1.3;margin:3px 0 0;letter-spacing:-.02em}
+.sub{font-size:13px;color:var(--muted);margin:4px 0 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);margin:12px 0}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.callout{padding:15px 17px;border-radius:13px;background:var(--blue-soft);color:#293d7b;font-size:14px}
+.callout.warn{background:var(--amber-soft);color:#75430c}
+.callout.green{background:var(--green-soft);color:#155b3a}
+.tag{display:inline-block;padding:3px 8px;border-radius:99px;font-size:11px;font-weight:750;background:#f0f2f6;color:#566174;margin-right:5px}
+.tag.blue{background:var(--blue-soft);color:var(--blue)}
+.tag.green{background:var(--green-soft);color:var(--green)}
+.tag.amber{background:var(--amber-soft);color:var(--amber)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0 4px}
+th{text-align:left;color:#526078;font-weight:750;background:#f7f9fc}
+th,td{padding:10px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:#7b4b18}
+td:nth-child(2){font-weight:650;color:#1d376e}
+.model{background:#f8faff;border:1px solid #e8edff;border-radius:13px;padding:16px;margin-top:13px}
+.model-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.model h4{margin:0;font-size:14px}
+.model p{margin:0 0 11px;font-size:14px;line-height:1.75}
+.model p:last-child{margin-bottom:0}
+.btn{border:1px solid var(--line);background:#fff;color:#34415a;border-radius:9px;padding:6px 10px;font-size:12px;cursor:pointer}
+.btn:hover{border-color:#aebeff;color:var(--blue)}
+details{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;font-size:14px;color:#33415b}
+details p{color:var(--muted);font-size:13px}
+.vocab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.vocab{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px}
+.vocab h3{font-size:15px;margin:0 0 8px}
+.vocab p{margin:7px 0;color:var(--muted);font-size:13px}
+.vocab table{margin-top:5px}
+.phrase-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.phrase{background:#f8faff;border:1px solid #edf0f8;border-radius:10px;padding:9px 11px;font-size:13px}
+.phrase b{display:block;color:#243d7e;font-weight:750}
+.prediction{border:1px solid var(--line);border-radius:17px;background:#fff;overflow:hidden;margin:14px 0;box-shadow:var(--shadow)}
+.pred-top{padding:19px 21px 14px;background:linear-gradient(90deg,#f3f6ff,#f3fbfb);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.pred-top h3{font-size:18px;margin:0}
+.pred-body{padding:18px 21px}
+.pred-body h4{font-size:13px;margin:15px 0 7px;color:#41516c}
+.wordchips{display:flex;flex-wrap:wrap;gap:7px}
+.word{font-size:12px;background:#f3f5f9;border:1px solid #e9edf3;border-radius:8px;padding:5px 8px}
+.word b{color:#243d7e;margin-right:4px}
+.examples{display:grid;gap:9px}
+.example{padding:11px 13px;background:#fafbfd;border-left:3px solid #9eb0ff;border-radius:0 9px 9px 0;font-size:13px}
+.example .cn{font-weight:650;margin-bottom:3px}
+.example .en{color:#47546b}
+.quiz-q{padding:15px 0;border-bottom:1px solid var(--line)}
+.quiz-q:last-child{border:0}
+.quiz-q h4{margin:0 0 9px;font-size:14px}
+.option{display:block;margin:6px 0;padding:8px 10px;border:1px solid var(--line);border-radius:9px;cursor:pointer;font-size:13px}
+.option:hover{background:#f8faff}
+.option input{margin-right:7px}
+.feedback{font-size:12px;margin-top:7px;color:var(--muted)}
+.score{font-size:22px;font-weight:800;color:var(--blue);margin:12px 0}
+.footer{margin-top:34px;color:var(--muted);font-size:12px;text-align:center}
+.hidden{display:none!important}
+mark{background:#fff0bd;padding:0 2px;border-radius:3px}
+@media(max-width:760px){
+ .wrap{padding:15px 13px 45px}.hero{padding:26px 22px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:21px}
+ .grid-2,.vocab-grid,.phrase-list{grid-template-columns:1fr}.section-head{display:block}.card{padding:17px}
+ table{font-size:12px}th,td{padding:8px 7px}
+}
+@media print{
+ body{background:#fff}.wrap{max-width:none;padding:0}.toolbar{position:static}.hero{box-shadow:none;print-color-adjust:exact}
+ .card,.stat,.prediction{box-shadow:none;break-inside:avoid}button,.search-row{display:none!important}
+ section{break-inside:auto}.prediction{break-inside:avoid}
+}
+
+/* Writing module */
+.writing-lead{padding:16px 18px;border:1px solid #dfe8ff;background:linear-gradient(110deg,#f1f5ff,#effafa);border-radius:14px;color:#34466b;font-size:14px;margin:12px 0 16px}
+.write-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:15px 0;box-shadow:var(--shadow)}
+.write-head{padding:19px 22px 16px;background:linear-gradient(105deg,#f1f5ff,#f0fbfa);border-bottom:1px solid var(--line)}
+.write-head h3{margin:7px 0 5px;font-size:19px;line-height:1.4}
+.write-head p{margin:0;color:var(--muted);font-size:13px}
+.write-body{padding:19px 22px 22px}
+.write-body h4{font-size:14px;margin:18px 0 8px;color:#34415b}
+.write-body h4:first-child{margin-top:0}
+.write-meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:7px}
+.write-prompt{padding:12px 14px;background:#f8faff;border-left:3px solid #8fa7ff;border-radius:0 10px 10px 0;font-family:Georgia,"Times New Roman",serif;font-size:14px;line-height:1.75}
+.write-table{font-size:12.5px}
+.write-table td:first-child{color:#8b4c20;font-weight:600}
+.write-table td:nth-child(2){color:#1d376e;font-weight:700}
+.write-original{white-space:pre-wrap;overflow-wrap:anywhere;background:#f7f8fb;border:1px solid #e9edf3;border-radius:11px;padding:14px;font:13px/1.85 Georgia,"Times New Roman",serif;color:#4b5567}
+.write-model{background:#f8faff;border:1px solid #e5ebff;border-radius:13px;padding:15px 16px;margin-top:10px}
+.write-model p{font:14px/1.9 Georgia,"Times New Roman",serif;color:#26334b;margin:0 0 11px}
+.write-model p:last-child{margin-bottom:0}
+.write-model-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.write-model-top strong{font-size:13px;color:#30477e}
+.write-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.write-tool{border:1px solid var(--line);border-radius:12px;padding:13px 14px;background:#fff}
+.write-tool b{display:block;color:#243d7e;font-size:13px;margin-bottom:4px}
+.write-tool span{font-size:12px;color:var(--muted)}
+.write-phrase-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.write-phrase{background:#f8faff;border:1px solid #edf0f8;border-radius:10px;padding:10px 12px;font-size:12.5px}
+.write-phrase b{display:block;color:#243d7e;margin-bottom:2px}
+.write-phrase span{color:var(--muted)}
+.write-note{font-size:12px;color:var(--muted);margin-top:8px}
+.write-quiz{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}
+.write-quiz .quiz-q{padding:12px 0}
+.write-quiz .option{font-size:12.5px}
+@media(max-width:760px){
+ .write-head{padding:17px}.write-body{padding:16px}.write-tools,.write-phrase-grid{grid-template-columns:1fr}
+ .write-table{font-size:11.5px}.write-table th,.write-table td{padding:7px 6px}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">CET-6 · Translation &amp; Writing</div>
+    <h1>六级综合英语学习站</h1>
+    <p>翻译校核 · 作文精修 · 易混词辨析 · 句型训练 · 自测复习</p>
+    <div class="hero-meta">
+      <span class="pill">基于平陆运河 / 长征精神 / 中医药 / 光伏产业</span>
+      <span class="pill">翻译与写作一体化复习</span>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><strong>4 篇</strong><span>翻译手写稿逐篇校核</span></div>
+    <div class="stat"><strong>3 篇</strong><span>作文原稿片段、纠错与修订范文</span></div>
+    <div class="stat"><strong>3 个</strong><span>翻译主题预测方向</span></div>
+  </div>
+
+  <div class="toolbar">
+    <nav class="nav">
+      <a href="#overview" class="active">复习总览</a>
+      <a href="#essays">翻译校核</a>
+      <a href="#writing">作文写作</a>
+      <a href="#vocabulary">词汇归纳</a>
+      <a href="#patterns">句型库</a>
+      <a href="#predictions">主题预测</a>
+      <a href="#quiz">翻译自测</a>
+    </nav>
+    <div class="search-row">
+      <input id="search" class="search" type="search" placeholder="搜索翻译、作文、词汇或搭配，例如 align / 能源转型">
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="section-head"><div><div class="kicker">01 · Overview</div><h2>复习总览</h2><p class="sub">先修正反复出现的表达问题，再积累可迁移的词组和句型。</p></div></div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>目前最需要解决的四类问题</h3>
+        <table>
+          <tr><th>问题</th><th>典型表现</th></tr>
+          <tr><td>词义辨析</td><td>precise / precious；prevalent / prevail</td></tr>
+          <tr><td>固定搭配</td><td>influence to；take in 70%；make a bridge</td></tr>
+          <tr><td>句法迁移</td><td>中文语序直译；not only...but also...结构不完整</td></tr>
+          <tr><td>语义精度</td><td>transport loss 误代 transport costs</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3>复习优先级</h3>
+        <div class="callout"><b>第一优先：</b>固定搭配。把单词放进词组和完整句子中记忆。</div>
+        <div class="callout warn" style="margin-top:9px"><b>第二优先：</b>易混词。特别区分词性、语义范围和使用场景。</div>
+        <div class="callout green" style="margin-top:9px"><b>第三优先：</b>句型迁移。熟练使用定语从句、分词结构、while、by 和 not only...but also...</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="essays">
+    <div class="section-head"><div><div class="kicker">02 · Manuscript Review</div><h2>四篇手写稿校核</h2><p class="sub">表格列出主要问题；参考译文可展开、复制。</p></div></div>
+
+    <article class="card searchable">
+      <span class="tag blue">01 · 基础设施</span><span class="tag amber">搭配问题较集中</span>
+      <h3>平陆运河 The Pinglu Canal</h3>
+      <table>
+        <tr><th>原表达</th><th>推荐表达</th><th>说明</th></tr>
+        <tr><td>centural infrastructure</td><td>project of the century</td><td>拼写错误；“世纪工程”不译为 central infrastructure。</td></tr>
+        <tr><td>which locates in</td><td>which is located in</td><td>表示地理位置用 be located in。</td></tr>
+        <tr><td>scheduled a various of measures</td><td>took a series of measures</td><td>采取措施用 take/adopt measures。</td></tr>
+        <tr><td>influence to environment</td><td>impact on the environment</td><td>固定搭配：impact on。</td></tr>
+        <tr><td>wild animals</td><td>wildlife</td><td>此处 wildlife 更适合表示野生动物整体。</td></tr>
+        <tr><td>transport the crops</td><td>ship goods</td><td>goods 指货物；crops 指农作物。</td></tr>
+        <tr><td>market overseas</td><td>overseas markets</td><td>“海外市场”的自然表达。</td></tr>
+        <tr><td>loss of transport</td><td>transport costs</td><td>运输成本不是运输损失。</td></tr>
+        <tr><td>local civilizations</td><td>local residents</td><td>居民是 residents，不是 civilizations。</td></tr>
+        <tr><td>world outside</td><td>the rest of the world</td><td>“世界其他地区”的常用表达。</td></tr>
+      </table>
+      <details>
+        <summary>展开参考译文</summary>
+        <div class="model" id="text-pinglu">
+          <div class="model-title"><h4>Reference Translation</h4><button class="btn" onclick="copyBlock('text-pinglu')">复制译文</button></div>
+          <p>The Pinglu Canal, hailed as the “project of the century”, is located in the Guangxi Zhuang Autonomous Region, with a total length of about 134 kilometers.</p>
+          <p>During its construction from 2022 to 2026, the local government attached great importance to ecological protection and adopted a series of measures to reduce the impact of construction on the environment and wildlife.</p>
+          <p>This canal, which links rivers with the sea, can ship goods from southwestern China directly to overseas markets, considerably shortening transport distances and significantly reducing transport costs.</p>
+          <p>The opening of the canal has not only promoted economic development along the route but also created more job opportunities for local residents.</p>
+          <p>As a major infrastructure project, the Pinglu Canal has further strengthened the links between southwestern China and the rest of the world, injecting new vitality into the opening-up of this region.</p>
+        </div>
+      </details>
+      <div class="callout" style="margin-top:13px"><b>本篇重点：</b>be hailed as · attach great importance to · take a series of measures · reduce the impact of A on B · inject new vitality into。</div>
+    </article>
+
+    <article class="card searchable">
+      <span class="tag blue">02 · 文化精神</span><span class="tag amber">词义偏差较明显</span>
+      <h3>长征精神 The Long March Spirit</h3>
+      <table>
+        <tr><th>原表达</th><th>推荐表达</th><th>说明</th></tr>
+        <tr><td>precise future</td><td>precious spiritual treasure</td><td>precious 珍贵的；precise 精确的。</td></tr>
+        <tr><td>roots in hearts</td><td>is deeply rooted in the hearts</td><td>固定表达 be rooted in。</td></tr>
+        <tr><td>makes the powerful strength</td><td>serves as a powerful force</td><td>serve as 表示“发挥……作用／成为”。</td></tr>
+        <tr><td>motivate people to without not fear</td><td>inspire people to fear no hardships</td><td>原句存在结构混乱和双重否定。</td></tr>
+        <tr><td>The army of Red</td><td>Red Army soldiers</td><td>“红军战士”的自然表达。</td></tr>
+        <tr><td>thousands mountain and rivers</td><td>countless mountains and rivers</td><td>“万水千山”可用 countless mountains and rivers。</td></tr>
+        <tr><td>testing heritages</td><td>historical sites</td><td>历史遗址不是 testing heritages。</td></tr>
+        <tr><td>are reserved</td><td>have been preserved</td><td>preserve 保存、保护；reserve 预留。</td></tr>
+        <tr><td>red tourism has been caused generally</td><td>red tourism has gradually gained popularity</td><td>“逐渐兴起”用 gain popularity。</td></tr>
+        <tr><td>keep the insisted</td><td>maintain firm beliefs</td><td>“保持坚定信念”的自然搭配。</td></tr>
+      </table>
+      <details>
+        <summary>展开参考译文</summary>
+        <div class="model" id="text-march">
+          <div class="model-title"><h4>Reference Translation</h4><button class="btn" onclick="copyBlock('text-march')">复制译文</button></div>
+          <p>The Long March spirit, a precious spiritual treasure of the Chinese nation, is deeply rooted in the hearts of the Chinese people, serving as a powerful force that inspires people to fear no hardships and move forward bravely.</p>
+          <p>From 1934 to 1936, Red Army soldiers crossed countless mountains and rivers, persevered under extremely difficult conditions, and ultimately completed the Long March successfully.</p>
+          <p>Nowadays, memorial halls have been built along the route of the Long March, and numerous historical sites have been preserved, becoming important places for learning about revolutionary history.</p>
+          <p>In recent years, red tourism has gradually gained popularity, with an increasing number of tourists visiting former revolutionary base areas to experience red culture and appreciate the Long March spirit.</p>
+          <p>In the new era, we should carry forward the Long March spirit, maintain firm beliefs, and make relentless efforts to realize the Chinese Dream of national rejuvenation.</p>
+        </div>
+      </details>
+      <div class="callout" style="margin-top:13px"><b>本篇重点：</b>be deeply rooted in · serve as a powerful force · persevere under difficult conditions · gain popularity · carry forward · make relentless efforts。</div>
+    </article>
+
+    <article class="card searchable">
+      <span class="tag blue">03 · 传统医学</span><span class="tag amber">术语需要统一</span>
+      <h3>中医药 Traditional Chinese Medicine</h3>
+      <table>
+        <tr><th>原表达</th><th>推荐表达</th><th>说明</th></tr>
+        <tr><td>vital treasure</td><td>precious treasure</td><td>此处强调“珍贵”，precious 更贴切。</td></tr>
+        <tr><td>the Chinese traditional Chinese culture</td><td>traditional Chinese culture</td><td>避免重复使用 Chinese。</td></tr>
+        <tr><td>thousands of years' inheritance</td><td>thousands of years of inheritance</td><td>名词结构更自然。</td></tr>
+        <tr><td>complete diagnosis and caring measures</td><td>a complete set of diagnostic and therapeutic methods</td><td>诊断与治疗方法。</td></tr>
+        <tr><td>diagnose the situation of the diseases</td><td>diagnose diseases / assess health conditions</td><td>避免 situation of 的直译。</td></tr>
+        <tr><td>watching</td><td>inspection</td><td>中医四诊中的“望”。</td></tr>
+        <tr><td>asking</td><td>inquiry</td><td>中医四诊中的“问”。</td></tr>
+        <tr><td>fire elements</td><td>the five elements</td><td>“五行”是 the five elements。</td></tr>
+        <tr><td>single advantage</td><td>unique advantages</td><td>“独特优势”。</td></tr>
+        <tr><td>global medicine regulation</td><td>global health governance</td><td>“全球卫生治理”。</td></tr>
+      </table>
+      <div class="callout warn" style="margin-top:12px"><b>四诊术语：</b>望 inspection；闻 auscultation and olfaction；问 inquiry；切 palpation（包括 pulse-taking 切脉）。</div>
+      <details>
+        <summary>展开参考译文</summary>
+        <div class="model" id="text-tcm">
+          <div class="model-title"><h4>Reference Translation</h4><button class="btn" onclick="copyBlock('text-tcm')">复制译文</button></div>
+          <p>Traditional Chinese medicine (TCM), a precious treasure of traditional Chinese culture, has developed over thousands of years into a comprehensive system of diagnosis and treatment.</p>
+          <p>Based on the theories of yin-yang and the five elements, TCM diagnoses illnesses through four methods: inspection, auscultation and olfaction, inquiry, and palpation (including pulse-taking).</p>
+          <p>Nowadays, while preserving its traditional diagnostic and therapeutic practices, TCM continuously integrates modern medical technology, demonstrating unique advantages in fields such as disease prevention and health maintenance.</p>
+          <p>The international spread of TCM has not only made significant contributions to global health governance but has also become an important bridge for cultural exchange between China and other countries.</p>
+        </div>
+      </details>
+      <div class="callout" style="margin-top:13px"><b>本篇重点：</b>diagnostic and therapeutic methods · disease prevention · health maintenance · integrate modern medical technology · cultural exchange。</div>
+    </article>
+
+    <article class="card searchable">
+      <span class="tag blue">04 · 新能源产业</span><span class="tag amber">专业词汇较多</span>
+      <h3>光伏产业 China's Photovoltaic Industry</h3>
+      <table>
+        <tr><th>原表达</th><th>推荐表达</th><th>说明</th></tr>
+        <tr><td>spectrum of industrial chain</td><td>scale of the industrial chain</td><td>spectrum 通常指光谱或范围。</td></tr>
+        <tr><td>technological level of core</td><td>level of core technologies</td><td>“核心技术水平”。</td></tr>
+        <tr><td>located in the top one globally</td><td>rank first globally / rank among the world's leading positions</td><td>表达全球领先。</td></tr>
+        <tr><td>photovoltaic cases modules</td><td>photovoltaic modules</td><td>删除误加的 cases。</td></tr>
+        <tr><td>take in 70%</td><td>account for more than 70%</td><td>表示占比用 account for。</td></tr>
+        <tr><td>application regions</td><td>application fields</td><td>应用领域。</td></tr>
+        <tr><td>large-scale ground power cities</td><td>large-scale ground-mounted power stations</td><td>大型地面电站。</td></tr>
+        <tr><td>distributed power sites</td><td>distributed power generation</td><td>分布式发电。</td></tr>
+        <tr><td>civilized power storage</td><td>residential energy storage</td><td>居民储能。</td></tr>
+        <tr><td>research and experiment</td><td>research and development</td><td>研发用 R&D。</td></tr>
+        <tr><td>global energy change</td><td>global energy transition</td><td>全球能源转型。</td></tr>
+        <tr><td>weather dealing</td><td>climate governance</td><td>气候治理，不是天气管理。</td></tr>
+      </table>
+      <details>
+        <summary>展开参考译文</summary>
+        <div class="model" id="text-pv">
+          <div class="model-title"><h4>Reference Translation</h4><button class="btn" onclick="copyBlock('text-pv')">复制译文</button></div>
+          <p>In recent years, China's photovoltaic industry has achieved leapfrog development, with both the scale of its industrial chain and the level of its core technologies ranking first globally.</p>
+          <p>China's PV modules account for more than 70% of the global photovoltaic module market, serving a wide range of applications, including large-scale ground-mounted power stations, distributed power generation, and residential energy storage.</p>
+          <p>Thanks to sustained investment in research and development, the cost of China's photovoltaic products has fallen significantly, providing strong support for the widespread adoption of clean energy worldwide.</p>
+          <p>The development of the PV industry not only helps China steadily advance its dual-carbon goals but also makes significant contributions to the global energy transition and climate governance.</p>
+        </div>
+      </details>
+      <div class="callout" style="margin-top:13px"><b>本篇重点：</b>photovoltaic modules · account for · distributed power generation · residential energy storage · research and development · energy transition。</div>
+    </article>
+  </section>
+
+
+  <section id="writing">
+    <div class="section-head"><div><div class="kicker">03 · Writing Workshop</div><h2>作文写作与精修</h2><p class="sub">三篇作文按“给定首句—原稿诊断—范文表达—修订稿—迁移训练”整理；原稿材料不完整处会明确标注。</p></div></div>
+    <div class="writing-lead"><b>学习顺序：</b>先读自己的原句，判断错误属于词义、搭配还是句法；再对照参考范文，最后背诵修订版中的可迁移表达。修订版保留你的核心立意，但不保留不自然的直译。<br><br><b>给定首句规则：</b>题目指定的第一句应原样保留，不另写一个自创开头，也不必用同义句重复题干。后续第一句要推进中心论点，而不是简单复述题目。站内词数按完整作文统计，包含给定首句。</div>
+
+    <article class="write-card searchable">
+      <div class="write-head">
+        <div class="write-meta"><span class="tag blue">Writing 01</span><span class="tag green">竞争与个人成长</span><span class="tag">2025年12月 · 第1套</span></div>
+        <h3>Preparing for Challenges in a Competitive World</h3>
+        <p>核心立意：竞争带来压力，也创造成长机会；大学生应从专业知识、实践经验和综合能力三个方面做好准备。</p>
+      </div>
+      <div class="write-body">
+        <h4>题目给定开头</h4>
+        <div class="write-prompt">Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.</div>
+
+        <details>
+          <summary>查看你的原稿（按此前转录内容保留）</summary>
+          <pre class="write-original">Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges.
+
+Countless challenges in the tide of competitions, however, bring about considerable chances to advance students themselves, so that they must stand out with a well-rounded preparation.
+
+First and foremost, in the colleges, the rank plays a leading role for most students to confront their subjects and academic competitions together, which the pressure is extraordinary. Under such a dilemma, college students are supposed to be self-discipline and manage time orderly in order to balance the study and school-life.
+
+Moreover, not merely is the college or society putting serious difficulties to students, but the are the outside making kinds of problems in such a time with AI and Internet. It is evident that a student without the skill of using AI can not figure out adapt himself due to the power of AI. What's of the significance for us is to learn from AI and promote ourselves assisted by it.
+
+From my perspective, it is true to say it is an increasing competitive world, but I boast the deeper underlying truth that the generation of unprecedented skills and problem-solving strength is coming now.</pre>
+          <p class="write-note">说明：原稿按你此前提供的文字转录；个别涂改处或手写辨识不清的位置，以可辨认内容为准。</p>
+        </details>
+
+        <h4>逐句纠错：原表达 → 推荐表达</h4>
+        <div style="overflow-x:auto">
+          <table class="write-table">
+            <tr><th>原表达</th><th>推荐表达</th><th>问题与记忆点</th></tr>
+            <tr><td>in the tide of competitions</td><td>amid fierce competition</td><td>“在激烈竞争中”；competition 常作不可数名词。</td></tr>
+            <tr><td>chances to advance students themselves</td><td>opportunities for personal growth</td><td>advance oneself 在此不自然；表达个人成长用 personal growth。</td></tr>
+            <tr><td>stand out with a well-rounded preparation</td><td>stand out through well-rounded preparation</td><td>through 表示“通过”；preparation 此处通常不加 a。</td></tr>
+            <tr><td>in the colleges</td><td>at university / during college</td><td>表示大学阶段，不用 in the colleges。</td></tr>
+            <tr><td>the rank plays a leading role</td><td>academic performance is often emphasized</td><td>rank 是排名；若想写绩点或成绩压力，应明确 academic performance。</td></tr>
+            <tr><td>confront their subjects and academic competitions</td><td>face academic demands and competition</td><td>face academic demands 比 confront subjects 自然。</td></tr>
+            <tr><td>which the pressure is extraordinary</td><td>which can create considerable pressure</td><td>which 从句缺少正确结构；改为主谓完整的定语从句。</td></tr>
+            <tr><td>be self-discipline</td><td>be self-disciplined / stay disciplined</td><td>discipline 是名词；disciplined 是形容词。</td></tr>
+            <tr><td>manage time orderly</td><td>manage time effectively</td><td>effectively 表示有效地；orderly 通常表示有秩序的。</td></tr>
+            <tr><td>balance the study and school-life</td><td>balance study and campus life</td><td>study 和 campus life 均可直接作泛指名词。</td></tr>
+            <tr><td>not merely ... but the are ...</td><td>Students face challenges from both academic life and society.</td><td>原句平行结构崩坏；优先拆成清楚的主谓句。</td></tr>
+            <tr><td>in such a time with AI and Internet</td><td>in the age of AI and the Internet</td><td>时代背景用 in the age of；Internet 前通常加 the。</td></tr>
+            <tr><td>cannot figure out adapt himself</td><td>may struggle to adapt to technological change</td><td>figure out 与 adapt 不能堆叠；adapt to 是固定搭配。</td></tr>
+            <tr><td>learn from AI and promote ourselves assisted by it</td><td>use AI tools critically and responsibly to support learning</td><td>promote ourselves 不等于自我提升；可用 improve ourselves / support learning。</td></tr>
+            <tr><td>What's of the significance for us</td><td>What matters is ... / It is important for us to ...</td><td>原结构不成立；用 What matters is 引出重点。</td></tr>
+            <tr><td>I boast the deeper underlying truth</td><td>I believe / I would argue that ...</td><td>boast 是“夸耀”；表达观点用 believe、argue 或 recognize。</td></tr>
+            <tr><td>problem-solving strength</td><td>problem-solving abilities</td><td>能力用 abilities / skills / capacity；strength 不适合此处。</td></tr>
+          </table>
+        </div>
+
+        <h4>修订范文：保留你的 AI 观点，强化论证主线 <span class="tag green">约158词</span></h4>
+        <div class="write-model" id="writing-model-competition">
+          <div class="write-model-top"><strong>Revised Model Essay</strong><button class="btn" onclick="copyBlock('writing-model-competition')">复制范文</button></div>
+          <p>Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges. Although fierce competition brings pressure, it also creates opportunities for personal growth. To stand out, students need to make the most of their university years.</p>
+          <p>First and foremost, they should build a solid academic foundation and strengthen their professional competence. Faced with heavy academic pressure, they need to stay disciplined and manage their time effectively to balance study and campus life. Equally important is gaining practical experience. Internships, research projects and volunteer activities allow students to apply theoretical knowledge to real-world situations. In the age of AI, students should also develop digital literacy and learn to use new tools critically and responsibly. AI can support learning, but independent thinking and problem-solving remain essential.</p>
+          <p>In short, effective preparation requires academic knowledge, practical experience and transferable skills. By setting clear goals and continuing to improve themselves, college students can face future challenges with confidence.</p>
+        </div>
+
+        <details>
+          <summary>展开参考范文（试卷答案解析所附）</summary>
+          <div class="write-model" id="writing-official-competition">
+            <div class="write-model-top"><strong>Reference Essay</strong><button class="btn" onclick="copyBlock('writing-official-competition')">复制范文</button></div>
+            <p>Living in an increasingly competitive world, college students should better prepare themselves to confront various challenges. As the employment environment becomes more severe and social demands continue to rise, we must make comprehensive preparations during college to stand out from the crowd.</p>
+            <p>First and foremost, we must solidify our professional knowledge and enhance our professional capabilities, which are the foundation for standing firm in the fierce competition. This primarily involves mastering specialized knowledge proficiently and cultivating excellent skills. Secondly, accumulating practical experience is equally important. We should actively participate in internships and volunteer services, applying theoretical knowledge to real-world situations. Furthermore, developing soft skills, such as communication, teamwork, and problem-solving, holds significant meaning, which can help us navigate unexpected difficulties in both work and life.</p>
+            <p>In conclusion, university is a critical period for making preparations. We must integrate the knowledge we acquire with practical experience and soft skills. Only in this way can we bravely face all challenges and embrace a bright future.</p>
+          </div>
+        </details>
+
+        <h4>本题可迁移表达</h4>
+        <div class="write-phrase-grid">
+          <div class="write-phrase"><b>amid fierce competition</b><span>在激烈竞争中</span></div>
+          <div class="write-phrase"><b>opportunities for personal growth</b><span>个人成长的机遇</span></div>
+          <div class="write-phrase"><b>build a solid academic foundation</b><span>打下坚实的学术基础</span></div>
+          <div class="write-phrase"><b>strengthen professional competence</b><span>提升专业能力</span></div>
+          <div class="write-phrase"><b>gain practical experience</b><span>积累实践经验</span></div>
+          <div class="write-phrase"><b>apply theory to real-world situations</b><span>将理论应用于现实情境</span></div>
+          <div class="write-phrase"><b>develop digital literacy</b><span>培养数字素养</span></div>
+          <div class="write-phrase"><b>use new tools critically and responsibly</b><span>审慎且负责任地使用新工具</span></div>
+          <div class="write-phrase"><b>transferable skills</b><span>可迁移能力</span></div>
+          <div class="write-phrase"><b>face future challenges with confidence</b><span>自信地面对未来挑战</span></div>
+        </div>
+        <div class="callout green" style="margin-top:13px"><b>结构提炼：</b>竞争背景与成长机遇 → 专业基础 → 实践经验与数字素养 → 总结三类准备。AI 适合作为综合能力的一部分，不宜取代整篇作文的中心论点。</div>
+      </div>
+    </article>
+
+    <article class="write-card searchable">
+      <div class="write-head">
+        <div class="write-meta"><span class="tag blue">Writing 02</span><span class="tag green">中国梦与青年发展</span><span class="tag">2025年12月 · 第2套</span></div>
+        <h3>The Chinese Dream and Young People's Aspirations</h3>
+        <p>核心立意：国家发展为青年提供舞台；青年通过创业、科技创新和文化传承实现个人价值，并助力民族复兴。</p>
+      </div>
+      <div class="write-body">
+        <h4>题目给定开头</h4>
+        <div class="write-prompt">While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth.</div>
+
+        <details>
+          <summary>查看你的原稿（按此前转录内容保留）</summary>
+          <pre class="write-original">While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth. A prosperous nation brings about countless opportunities with its solid infrastructure including the regions of energy, traffic and technology.
+
+First and foremost, with powerful conditions, young people are available for better academic education promoting themselves well-roundes with specialistic knowledge and practising skills, which nourish the young to adapt to kinds of jobs and achieve their goals under the Chinese Dream. What's more, it is the approach to realizing their self-worth that strive themselves into the national demands.
+
+For instance, facing such a tide of AI, Liang has made a success called "DeepSeek" to confront the dilemma playing a leading role in the competition of the global high-technology. It is evident that Liang has realized his own dream while advance the Chinese Dream with his efforts.
+
+In my opinion, young people not merely enjoy the considerable chances to develop themselves in the aspects of the Chinese Dream, but bond (themselves) their dreams to the national requirements relatively. By making little contributions to the Chinese Dream, young people always figure out their self-worth and pursue them with a joint effort.</pre>
+          <p class="write-note">说明：保留了你此前提供的转录形式，包括原稿中的词形、搭配和句法错误，便于逐项核对。</p>
+        </details>
+
+        <h4>逐句纠错：原表达 → 推荐表达</h4>
+        <div style="overflow-x:auto">
+          <table class="write-table">
+            <tr><th>原表达</th><th>推荐表达</th><th>问题与记忆点</th></tr>
+            <tr><td>with powerful conditions</td><td>under favorable conditions</td><td>“在有利条件下”；powerful 不表示条件优越。</td></tr>
+            <tr><td>are available for better academic education</td><td>have access to better educational opportunities</td><td>available 表示可获得/可使用；“有机会接受教育”用 have access to。</td></tr>
+            <tr><td>promoting themselves well-rounded</td><td>become well-rounded individuals</td><td>promote 不能这样直接接 well-rounded；become 表示成为。</td></tr>
+            <tr><td>specialistic knowledge</td><td>specialized knowledge</td><td>固定表达：specialized knowledge，专业知识。</td></tr>
+            <tr><td>practising skills</td><td>practical skills</td><td>practising 是动词/动名词；practical 是形容词。</td></tr>
+            <tr><td>which nourish the young</td><td>which equip them with ...</td><td>nourish 是滋养；equip sb. with sth. 是使某人具备某种能力。</td></tr>
+            <tr><td>adapt to kinds of jobs</td><td>prepare for a wide range of careers</td><td>职业场景用 careers；a wide range of 比 kinds of 更正式。</td></tr>
+            <tr><td>under the Chinese Dream</td><td>in the context of the Chinese Dream</td><td>表示时代背景可用 in the context of；也可写 while contributing to national development。</td></tr>
+            <tr><td>strive themselves into the national demands</td><td>align personal aspirations with national needs</td><td>strive 不接 themselves into；align A with B 表示使两者相协调。</td></tr>
+            <tr><td>facing such a tide of AI</td><td>amid the rapid development of AI</td><td>“在人工智能快速发展的背景下”。</td></tr>
+            <tr><td>Liang has made a success called DeepSeek</td><td>the development of DeepSeek</td><td>产品/技术用 develop；取得成功用 achieve success。</td></tr>
+            <tr><td>confront the dilemma</td><td>address a challenge / illustrate ...</td><td>challenge 比 dilemma 更适合一般科技发展语境。</td></tr>
+            <tr><td>competition of the global high-technology</td><td>global high-tech competition</td><td>固定搭配：high-tech competition。</td></tr>
+            <tr><td>while advance the Chinese Dream</td><td>while advancing national development</td><td>while 后若省略主语，动词通常用 -ing 形式。</td></tr>
+            <tr><td>not merely ... but bond ... relatively</td><td>not only ... but also align ...</td><td>关联结构要平行；relatively 在此没有对应含义，应删除。</td></tr>
+            <tr><td>considerable chances</td><td>ample opportunities</td><td>表达发展机遇时，opportunities 通常比 chances 更准确。</td></tr>
+            <tr><td>little contributions</td><td>meaningful contributions</td><td>“作出有意义的贡献”；little 容易变成贡献微小。</td></tr>
+            <tr><td>figure out their self-worth</td><td>realize their self-worth</td><td>figure out 是弄清楚；realize 是实现。</td></tr>
+            <tr><td>pursue them</td><td>pursue their dreams</td><td>明确代词指代，避免 them 指代不清。</td></tr>
+            <tr><td>with a joint effort</td><td>through collective efforts / work together</td><td>“通过共同努力”常用 through collective efforts。</td></tr>
+          </table>
+        </div>
+
+        <h4>修订范文：保留个人价值与 DeepSeek 例子 <span class="tag green">约163词</span></h4>
+        <div class="write-model" id="writing-model-chinadream">
+          <div class="write-model-top"><strong>Revised Model Essay</strong><button class="btn" onclick="copyBlock('writing-model-chinadream')">复制范文</button></div>
+          <p>While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth. As the country develops, progress in energy, transportation and technology creates a favorable environment for them to pursue their ambitions.</p>
+          <p>First and foremost, young people should make full use of educational opportunities to acquire specialized knowledge and develop practical skills. These abilities help them become well-rounded individuals and prepare them for a wide range of careers. More importantly, they can realize their self-worth by aligning their personal aspirations with national needs. For example, the success of DeepSeek, developed by Liang and his team, shows how young innovators can turn personal ambitions into contributions to national technological progress. In this way, individual aspirations and national development can reinforce each other.</p>
+          <p>In short, the Chinese Dream offers young people a broad stage on which to develop their talents. By making meaningful contributions and working together, they can pursue their own dreams while helping build a brighter future for the country.</p>
+        </div>
+
+        <details>
+          <summary>展开参考范文（试卷答案解析所附）</summary>
+          <div class="write-model" id="writing-official-chinadream">
+            <div class="write-model-top"><strong>Reference Essay</strong><button class="btn" onclick="copyBlock('writing-official-chinadream')">复制范文</button></div>
+            <p>While striving for the Chinese Dream, young people enjoy more opportunities to realize their self-worth. Undoubtedly, these opportunities are unique characteristics of our era, which closely link personal dreams with national rejuvenation and provide a broad stage for young people to pursue their ideals and showcase their talents.</p>
+            <p>First of all, the thriving market and supportive entrepreneurial policies provide young people with funding and training for starting their own businesses. Particularly in emerging fields such as rural e-commerce, an increasing number of college graduates choose to stay in their hometowns to support farmers. Secondly, the nation's investment in technological innovation enables young researchers to engage in cutting-edge projects and achieve technological breakthroughs. For example, countless talented young people have devoted themselves to fields like artificial intelligence and renewable energy. Lastly, the growing respect for diverse talents allows young people to thrive in creative industries. From digital content creation to cultural heritage preservation, young people are striving to inherit the fine traditions of the Chinese nation and share China's perspectives.</p>
+            <p>In summary, the Chinese Dream is closely connected to the personal dreams of young people. By seizing opportunities and pursuing our dreams, we can not only fully realize our self-worth but also work together to build a better homeland.</p>
+          </div>
+        </details>
+
+        <h4>本题可迁移表达</h4>
+        <div class="write-phrase-grid">
+          <div class="write-phrase"><b>realize one's self-worth</b><span>实现自身价值</span></div>
+          <div class="write-phrase"><b>pursue one's aspirations</b><span>追求个人抱负</span></div>
+          <div class="write-phrase"><b>a broad stage for young people</b><span>青年施展才华的广阔舞台</span></div>
+          <div class="write-phrase"><b>showcase one's talents</b><span>展示个人才华</span></div>
+          <div class="write-phrase"><b>supportive entrepreneurial policies</b><span>支持创业的政策</span></div>
+          <div class="write-phrase"><b>engage in cutting-edge projects</b><span>参与前沿项目</span></div>
+          <div class="write-phrase"><b>achieve technological breakthroughs</b><span>取得技术突破</span></div>
+          <div class="write-phrase"><b>align personal aspirations with national needs</b><span>将个人理想与国家需求相结合</span></div>
+          <div class="write-phrase"><b>contribute to national development</b><span>为国家发展作贡献</span></div>
+          <div class="write-phrase"><b>work together to build a better homeland</b><span>共同建设更美好的家园</span></div>
+        </div>
+        <div class="callout green" style="margin-top:13px"><b>结构提炼：</b>时代机遇与个人价值 → 创业支持 → 科技创新 → 文化传承 → 个人理想与民族复兴相连。你的 DeepSeek 例子可归入“科技创新”，但应服务于主题，避免夸大其地位。</div>
+      </div>
+    </article>
+
+    <article class="write-card searchable">
+      <div class="write-head">
+        <div class="write-meta"><span class="tag blue">Writing 03</span><span class="tag green">教师作用与个人成长</span><span class="tag">六级议论文 · 第3篇</span></div>
+        <h3>The Role of Teachers in Students’ Academic and Personal Development</h3>
+        <p>核心立意：教师既传授专业知识、推动学业发展，也通过引导和示范塑造学生品格，帮助学生成长为全面发展的人。</p>
+      </div>
+      <div class="write-body">
+        <h4>题目给定开头</h4>
+        <div class="write-prompt">It is believed that teachers can exert a profound influence on their students’ academic pursuit and personal development.</div>
+        <div class="callout" style="margin-top:11px"><b>本题写作起点：</b>上句是题目给定句，直接保留。正文沿“学业发展—品格塑造”两条线展开，最后回扣教师对青年成长的引导作用。</div>
+
+        <h4>原稿关键错误表达与逐项纠错</h4>
+        <div class="callout warn"><b>原稿材料边界：</b>本轮提供的是错误表达清单和润色稿，并非完整原稿全文。以下只整理可核实的原句片段，不将片段拼接成一篇虚构原稿。</div>
+        <div style="overflow-x:auto">
+          <table class="write-table">
+            <tr><th>原表达 / 错误片段</th><th>推荐表达</th><th>问题与记忆点</th></tr>
+            <tr><td>have access to develop the students’ in characters</td><td>help students develop their character<br>shape students’ values and character</td><td>have access to 后接名词性成分，表示“有机会获得/使用”；它不能表达“帮助学生塑造品格”。此处应改用 help / shape。</td></tr>
+            <tr><td>knowledge, which promote them</td><td>knowledge, which promotes their intellectual development<br>knowledge, which broadens their understanding</td><td>knowledge 是不可数名词，关系从句谓语用 promotes；但 promote them 语义不自然，宜明确知识带来的作用。</td></tr>
+            <tr><td>with a motivated pursuit to academy</td><td>with a strong motivation to pursue academic excellence<br>a strong commitment to academic progress</td><td>academy 是“学院/学术机构”；“学业、学术的”用 academic。搭配可用 motivation to pursue 或 commitment to。</td></tr>
+            <tr><td>by the approach to the creative habit</td><td>thereby fostering creative thinking<br>through this process, students can develop creative habits</td><td>原表达是中文语序直译。表示“由此培养创造性思维”可用 thereby fostering；creative thinking 比 the creative habit 自然。</td></tr>
+            <tr><td>theirs characters</td><td>their character</td><td>their 是形容词性物主代词；表示整体品格时 character 通常作不可数名词，不加 -s。</td></tr>
+            <tr><td>make well-rounded individuals covering self-discipline...</td><td>help students become well-rounded individuals with qualities such as self-discipline, patience and creativity</td><td>用 help sb. become... 表示“帮助某人成为”；品质用 with qualities such as... 引出，不用 covering。</td></tr>
+            <tr><td>In the nutshell</td><td>In a nutshell</td><td>固定短语，意为“简言之、总而言之”；冠词必须用 a。</td></tr>
+            <tr><td>make leading roles</td><td>play a leading role</td><td>固定搭配 play a role in；可扩展为 play a leading role in guiding students。</td></tr>
+          </table>
+        </div>
+
+        <h4>值得保留的表达与结构</h4>
+        <div class="write-tools">
+          <div class="write-tool"><b>exert a profound influence on</b><span>“对……产生深远影响”，搭配准确，适合教育、科技、社会发展等议题。</span></div>
+          <div class="write-tool"><b>Not merely do... but they also...</b><span>Not merely 前置引发部分倒装；结构有辨识度，但要确保后半句与前半句语义平行。</span></div>
+          <div class="write-tool"><b>specialized knowledge</b><span>专业知识；比 specialistic knowledge 自然、规范。</span></div>
+          <div class="write-tool"><b>self-discipline · patience</b><span>自律与耐心，适合品格培养、个人成长类论证。</span></div>
+          <div class="write-tool"><b>of vital significance</b><span>具有重要意义；也可用 be of vital importance，后者更常见。</span></div>
+          <div class="write-tool"><b>play a leading role in</b><span>在……中发挥引领作用；注意动词用 play，不用 make。</span></div>
+        </div>
+
+        <details>
+          <summary>查看本轮提供的润色稿（原文保留）</summary>
+          <div class="write-model" id="writing-doubao-teachers">
+            <div class="write-model-top"><strong>Provided Polished Version</strong><button class="btn" onclick="copyBlock('writing-doubao-teachers')">复制润色稿</button></div>
+            <p>It is believed that teachers can exert a profound influence on their students’ academic pursuit and personal development.<br>Not merely do teachers equip students with specialized knowledge and skills as instructors, but they also shape students’ character while teaching.</p>
+            <p>First and foremost, they introduce basic and advanced knowledge, which encourages students to build a broader understanding of the world and fuels their pursuit of academic excellence. In this way, students are motivated to develop creative thinking and strive for innovations. What’s more, beyond academic skills, students’ personalities are refined. Teachers help them become well-rounded individuals with qualities such as self-discipline, patience and creativity. These influences are of vital significance for their promising future.</p>
+            <p>In a nutshell, teachers, as experts in various fields, play a leading role in guiding students academically and morally. The positive impact of teaching helps young people grow into a capable and thoughtful new generation.</p>
+          </div>
+          <p class="write-note">按空格分词统计，这一版约 148 词（包含题目给定首句），低于六级作文通常要求的 150 词下限；“180 词左右”的标注与实际词数不符。</p>
+        </details>
+
+        <h4>推荐定稿版：保留倒装与双线立意 <span class="tag green">约161词</span></h4>
+        <div class="write-model" id="writing-model-teachers">
+          <div class="write-model-top"><strong>Recommended Final Essay</strong><button class="btn" onclick="copyBlock('writing-model-teachers')">复制定稿</button></div>
+          <p>It is believed that teachers can exert a profound influence on their students’ academic pursuit and personal development. Not merely do teachers equip students with specialized knowledge and skills, but they also serve as role models who shape students’ character.</p>
+          <p>First and foremost, teachers introduce both basic and advanced knowledge, which broadens students’ understanding of the world and fuels their pursuit of academic excellence. Such knowledge lays a solid foundation for further study and encourages students to think independently. In this way, students are motivated to develop creative thinking and seek innovative solutions.</p>
+          <p>What’s more, teachers guide students to become well-rounded individuals with qualities such as self-discipline, patience and creativity. By setting a positive example and offering timely support, they help students build confidence and deal with difficulties responsibly. These qualities are vital to students’ future development.</p>
+          <p>In a nutshell, teachers play a leading role in guiding students academically and morally. Their influence helps shape a capable and thoughtful younger generation.</p>
+        </div>
+        <p class="write-note">推荐稿约 161 词，包含题目给定首句。保留 Not merely do... 的倒装，同时删去 as instructors、students’ personalities are refined 等不够自然或重复的表达。</p>
+
+        <details>
+          <summary>范文重点背诵句与表达（按本轮提供内容整理）</summary>
+          <div class="write-model" id="writing-teachers-phrases">
+            <div class="write-model-top"><strong>Reference Phrases</strong><button class="btn" onclick="copyBlock('writing-teachers-phrases')">复制表达</button></div>
+            <p><b>Beyond imparting knowledge, teachers also shape students’ values and serve as guides on their journey of growth.</b><br>教师除了传授知识，还塑造学生的价值观，并在人生成长道路上发挥引导作用。</p>
+            <p><b>cultivate their critical thinking</b><br>培养他们的批判性思维。</p>
+            <p><b>form a sound outlook on life, values, and the world</b><br>树立正确的人生观、价值观和世界观。</p>
+            <p><b>thereby enabling them to grow into responsible and thoughtful individuals</b><br>从而使他们成长为有担当、善于思考的人。</p>
+          </div>
+          <div class="callout" style="margin-top:10px"><b>句型提示：</b>Beyond + V-ing 可表示“除了……之外”；thereby + V-ing 表示前述行为带来的结果；cultivate 常与 critical thinking、creativity、good habits 搭配。</div>
+        </details>
+
+        <h4>本题可迁移表达</h4>
+        <div class="write-phrase-grid">
+          <div class="write-phrase"><b>exert a profound influence on</b><span>对……产生深远影响</span></div>
+          <div class="write-phrase"><b>shape students’ character and values</b><span>塑造学生的品格与价值观</span></div>
+          <div class="write-phrase"><b>pursue academic excellence</b><span>追求学业卓越</span></div>
+          <div class="write-phrase"><b>cultivate critical thinking</b><span>培养批判性思维</span></div>
+          <div class="write-phrase"><b>serve as role models</b><span>发挥榜样作用</span></div>
+          <div class="write-phrase"><b>self-discipline and patience</b><span>自律与耐心</span></div>
+          <div class="write-phrase"><b>play a leading role in</b><span>在……中发挥引领作用</span></div>
+          <div class="write-phrase"><b>be of vital significance to</b><span>对……具有重要意义</span></div>
+          <div class="write-phrase"><b>thereby enabling them to...</b><span>从而使他们能够……</span></div>
+          <div class="write-phrase"><b>grow into responsible individuals</b><span>成长为有责任感的人</span></div>
+        </div>
+        <div class="callout green" style="margin-top:13px"><b>结构提炼：</b>题目给定句 → 教师的双重作用（知识传授 + 品格塑造）→ 学业成长（知识、独立思考、创新）→ 品格成长（自律、耐心、创造力）→ 总结教师的引导作用。</div>
+      </div>
+    </article>
+
+    <div class="card searchable">
+      <h3>前两篇复核：是否需要重写？</h3>
+      <div class="write-tools">
+        <div class="write-tool"><b>Writing 01 · 竞争与个人成长</b><span>不需要结构性重写。修订稿完整保留题目给定首句，后文从竞争压力转入成长机会，再按专业基础、实践经验、AI 数字素养展开，结尾归纳准备方向。约 158 词，结构闭合。</span></div>
+        <div class="write-tool"><b>Writing 02 · 中国梦与青年发展</b><span>不需要结构性重写。给定首句原样保留，正文由教育与技能推进到个人理想和国家需求，DeepSeek 例子承担科技创新论证。已将例子改得更具体，突出青年创新者的主体作用。约 163 词。</span></div>
+      </div>
+      <div class="callout green"><b>复核结论：</b>前两篇的给定首句均保留准确，段落逻辑与结尾回扣没有原则性问题。第一篇维持原稿；第二篇只需采用上方更新后的 DeepSeek 例句，不必推倒重写。第三篇按相同标准加入。</div>
+    </div>
+
+    <section id="writing-toolkit" style="margin-top:24px">
+      <div class="section-head"><div><div class="kicker">Writing Toolkit</div><h2>三篇作文的共性归纳</h2><p class="sub">把反复出现的错误转化为固定搭配、稳定句型和可复用的论证结构。</p></div></div>
+      <div class="card searchable">
+        <h3>你目前最需要稳定的四类语言能力</h3>
+        <div class="write-tools">
+          <div class="write-tool"><b>01 · 词性与词形</b><span>self-discipline → self-disciplined；specialistic → specialized；practising → practical；well-rounded 拼写与词性。</span></div>
+          <div class="write-tool"><b>02 · 动词搭配</b><span>have access to；equip sb. with；align A with B；realize self-worth；contribute to；manage time effectively。</span></div>
+          <div class="write-tool"><b>03 · 句法与平行</b><span>not only ... but also ...；while + V-ing；enable sb. to do；allow sb. to do；避免两个谓语无连接地堆叠。</span></div>
+          <div class="write-tool"><b>04 · 语义精度</b><span>figure out ≠ realize；boast ≠ believe；nourish ≠ equip；available ≠ have access to；traffic ≠ transportation。</span></div>
+          <div class="write-tool"><b>05 · 品格与教育搭配</b><span>shape students’ character；cultivate critical thinking；pursue academic excellence；play a leading role in；be of vital significance to。</span></div>
+          <div class="write-tool"><b>06 · 名词与代词</b><span>character 表整体品格时通常作不可数名词；their 是物主限定词，不能写成 theirs characters；which 的谓语要与先行词保持一致。</span></div>
+        </div>
+      </div>
+
+      <div class="card searchable">
+        <h3>八个可迁移句型</h3>
+        <div style="overflow-x:auto">
+          <table class="write-table">
+            <tr><th>功能</th><th>句型</th><th>使用场景</th></tr>
+            <tr><td>让步与转折</td><td>Although A brings pressure, it also creates opportunities for B.</td><td>竞争、挑战、技术变革</td></tr>
+            <tr><td>提出首要观点</td><td>To begin with, students should build a solid foundation in ...</td><td>教育、能力、职业发展</td></tr>
+            <tr><td>强调第二因素</td><td>Equally important is gaining hands-on experience.</td><td>实践、志愿服务、实习</td></tr>
+            <tr><td>解释具体作用</td><td>These experiences allow students to apply what they have learned in real-world settings.</td><td>实践价值、能力培养</td></tr>
+            <tr><td>引入时代背景</td><td>In the age of AI, students should develop digital literacy and use new tools critically and responsibly.</td><td>人工智能、数字化转型</td></tr>
+            <tr><td>连接个人与国家</td><td>One way to realize one's self-worth is to align personal aspirations with national needs.</td><td>中国梦、青年责任、社会贡献</td></tr>
+            <tr><td>总结多项因素</td><td>Effective preparation requires a balance of A, B and C.</td><td>综合素质、全面发展</td></tr>
+            <tr><td>结尾行动</td><td>By making meaningful contributions, young people can help build a brighter future.</td><td>个人成长、社会责任</td></tr>
+            <tr><td>倒装强调</td><td>Not merely do teachers impart knowledge, but they also shape students’ character.</td><td>强调教育的双重作用；注意 Not merely 前置后的助动词倒装。</td></tr>
+            <tr><td>结果补充</td><td>..., thereby enabling students to become responsible individuals.</td><td>用 thereby + V-ing 表示前述行为产生的结果。</td></tr>
+            <tr><td>品格培养</td><td>Teachers help students become well-rounded individuals with qualities such as A, B and C.</td><td>教育、成长、品格类题目。</td></tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="card searchable">
+        <h3>主题词汇：按写作功能积累</h3>
+        <div class="write-phrase-grid">
+          <div class="write-phrase"><b>fierce competition</b><span>激烈竞争</span></div>
+          <div class="write-phrase"><b>social demands</b><span>社会需求</span></div>
+          <div class="write-phrase"><b>personal growth</b><span>个人成长</span></div>
+          <div class="write-phrase"><b>professional competence</b><span>专业能力</span></div>
+          <div class="write-phrase"><b>hands-on experience</b><span>实践经验</span></div>
+          <div class="write-phrase"><b>critical thinking</b><span>批判性思维</span></div>
+          <div class="write-phrase"><b>problem-solving abilities</b><span>解决问题的能力</span></div>
+          <div class="write-phrase"><b>transferable skills</b><span>可迁移能力</span></div>
+          <div class="write-phrase"><b>digital literacy</b><span>数字素养</span></div>
+          <div class="write-phrase"><b>technological innovation</b><span>技术创新</span></div>
+          <div class="write-phrase"><b>national rejuvenation</b><span>民族复兴</span></div>
+          <div class="write-phrase"><b>cultural heritage preservation</b><span>文化遗产保护</span></div>
+          <div class="write-phrase"><b>exert a profound influence on</b><span>对……产生深远影响</span></div>
+          <div class="write-phrase"><b>shape students’ character</b><span>塑造学生品格</span></div>
+          <div class="write-phrase"><b>pursue academic excellence</b><span>追求学业卓越</span></div>
+          <div class="write-phrase"><b>cultivate critical thinking</b><span>培养批判性思维</span></div>
+          <div class="write-phrase"><b>serve as role models</b><span>发挥榜样作用</span></div>
+          <div class="write-phrase"><b>thereby enabling them to...</b><span>从而使他们能够……</span></div>
+        </div>
+      </div>
+
+      <div class="card searchable">
+        <h3>六级作文的稳定组织方式</h3>
+        <div class="write-tools">
+          <div class="write-tool"><b>开头：背景 + 主题</b><span>承接题目给定句，补充一层时代背景，再明确文章主旨。</span></div>
+          <div class="write-tool"><b>主体：分论点 + 解释</b><span>每段集中论证一个要点；观点之后补充原因、作用或具体例子。</span></div>
+          <div class="write-tool"><b>例子：具体但不过度</b><span>使用真实、熟悉且能说明观点的例子；例子要解释其与主题的联系。</span></div>
+          <div class="write-tool"><b>结尾：归纳 + 行动</b><span>回扣题目，归纳前文的两到三个关键因素，给出明确行动方向。</span></div>
+        </div>
+        <div class="callout" style="margin-top:12px"><b>考场检查：</b>是否保留题目给定句；是否达到 150 词；每段是否只有一个中心任务；主谓是否完整；词性与搭配是否正确；not only ... but also ... 是否平行；代词是否有明确指代。</div>
+      </div>
+
+      <div class="card searchable write-quiz">
+        <h3>十四道写作搭配自测</h3>
+        <p class="sub">选择最自然的表达，检查三篇作文中反复出现的易错点。</p>
+        <form id="writing-quiz">
+          <div class="quiz-q"><h4>1. College students should remain ___ when facing academic pressure.</h4>
+            <label class="option"><input type="radio" name="wq1" value="a">self-discipline</label>
+            <label class="option"><input type="radio" name="wq1" value="b">self-disciplined</label>
+            <label class="option"><input type="radio" name="wq1" value="c">self-disciplinarily</label><div class="feedback" data-wfeedback="wq1"></div>
+          </div>
+          <div class="quiz-q"><h4>2. “有机会接受更好的教育”应表达为：</h4>
+            <label class="option"><input type="radio" name="wq2" value="a">be available for better education</label>
+            <label class="option"><input type="radio" name="wq2" value="b">have access to better education</label>
+            <label class="option"><input type="radio" name="wq2" value="c">be equipped to better education</label><div class="feedback" data-wfeedback="wq2"></div>
+          </div>
+          <div class="quiz-q"><h4>3. “实践技能”的正确表达是：</h4>
+            <label class="option"><input type="radio" name="wq3" value="a">practising skills</label>
+            <label class="option"><input type="radio" name="wq3" value="b">practiceable skills</label>
+            <label class="option"><input type="radio" name="wq3" value="c">practical skills</label><div class="feedback" data-wfeedback="wq3"></div>
+          </div>
+          <div class="quiz-q"><h4>4. “将个人理想与国家需求相结合”应表达为：</h4>
+            <label class="option"><input type="radio" name="wq4" value="a">align personal aspirations with national needs</label>
+            <label class="option"><input type="radio" name="wq4" value="b">strive personal aspirations into national needs</label>
+            <label class="option"><input type="radio" name="wq4" value="c">bond personal aspirations to national demands relatively</label><div class="feedback" data-wfeedback="wq4"></div>
+          </div>
+          <div class="quiz-q"><h4>5. “实现自身价值”最自然的表达是：</h4>
+            <label class="option"><input type="radio" name="wq5" value="a">figure out one's self-worth</label>
+            <label class="option"><input type="radio" name="wq5" value="b">realize one's self-worth</label>
+            <label class="option"><input type="radio" name="wq5" value="c">nourish one's self-worth</label><div class="feedback" data-wfeedback="wq5"></div>
+          </div>
+          <div class="quiz-q"><h4>6. When used with an omitted subject shared by the main clause, “while ___ national development” should be：</h4>
+            <label class="option"><input type="radio" name="wq6" value="a">advance</label>
+            <label class="option"><input type="radio" name="wq6" value="b">advanced</label>
+            <label class="option"><input type="radio" name="wq6" value="c">advancing</label><div class="feedback" data-wfeedback="wq6"></div>
+          </div>
+          <div class="quiz-q"><h4>7. “夸耀、吹嘘”对应哪个词？</h4>
+            <label class="option"><input type="radio" name="wq7" value="a">boast</label>
+            <label class="option"><input type="radio" name="wq7" value="b">believe</label>
+            <label class="option"><input type="radio" name="wq7" value="c">recognize</label><div class="feedback" data-wfeedback="wq7"></div>
+          </div>
+          <div class="quiz-q"><h4>8. “通过共同努力”更自然的表达是：</h4>
+            <label class="option"><input type="radio" name="wq8" value="a">with a joint effort</label>
+            <label class="option"><input type="radio" name="wq8" value="b">through collective efforts</label>
+            <label class="option"><input type="radio" name="wq8" value="c">by little contributions</label><div class="feedback" data-wfeedback="wq8"></div>
+          </div>
+          <div class="quiz-q"><h4>9. Teachers can ___ students’ character and values.</h4>
+            <label class="option"><input type="radio" name="wq9" value="a">shape</label>
+            <label class="option"><input type="radio" name="wq9" value="b">access</label>
+            <label class="option"><input type="radio" name="wq9" value="c">make</label><div class="feedback" data-wfeedback="wq9"></div>
+          </div>
+          <div class="quiz-q"><h4>10. Teachers play a leading ___ in students’ growth.</h4>
+            <label class="option"><input type="radio" name="wq10" value="a">place</label>
+            <label class="option"><input type="radio" name="wq10" value="b">role</label>
+            <label class="option"><input type="radio" name="wq10" value="c">position</label><div class="feedback" data-wfeedback="wq10"></div>
+          </div>
+          <div class="quiz-q"><h4>11. “总而言之”应表达为：</h4>
+            <label class="option"><input type="radio" name="wq11" value="a">in the nutshell</label>
+            <label class="option"><input type="radio" name="wq11" value="b">in a nutshell</label>
+            <label class="option"><input type="radio" name="wq11" value="c">on a nutshell</label><div class="feedback" data-wfeedback="wq11"></div>
+          </div>
+          <div class="quiz-q"><h4>12. “培养批判性思维”最自然的搭配是：</h4>
+            <label class="option"><input type="radio" name="wq12" value="a">cultivate critical thinking</label>
+            <label class="option"><input type="radio" name="wq12" value="b">make critical thinking</label>
+            <label class="option"><input type="radio" name="wq12" value="c">grow critical thinking</label><div class="feedback" data-wfeedback="wq12"></div>
+          </div>
+          <div class="quiz-q"><h4>13. Knowledge, which ___ students’ understanding of the world, is essential.</h4>
+            <label class="option"><input type="radio" name="wq13" value="a">broaden</label>
+            <label class="option"><input type="radio" name="wq13" value="b">broadens</label>
+            <label class="option"><input type="radio" name="wq13" value="c">broadening</label><div class="feedback" data-wfeedback="wq13"></div>
+          </div>
+          <div class="quiz-q"><h4>14. “追求学业卓越”应表达为：</h4>
+            <label class="option"><input type="radio" name="wq14" value="a">pursuit to academic excellence</label>
+            <label class="option"><input type="radio" name="wq14" value="b">pursue of academic excellence</label>
+            <label class="option"><input type="radio" name="wq14" value="c">pursue academic excellence</label><div class="feedback" data-wfeedback="wq14"></div>
+          </div>
+          <button class="btn" type="submit" style="background:#315efb;color:#fff;border-color:#315efb;padding:9px 16px">提交写作自测</button>
+          <button class="btn" type="button" id="reset-writing-quiz">重新作答</button>
+        </form>
+        <div id="writing-score" class="score" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <div class="callout green" style="margin-top:16px"><b>第三篇已加入：</b>教师作用主题已完成错误片段校核、润色稿对照、推荐定稿和背诵表达归纳。完整原稿尚未提供，站点只记录本轮可核实的原句片段，不拼接虚构原稿。</div>
+  </section>
+
+  <section id="vocabulary">
+    <div class="section-head"><div><div class="kicker">04 · Vocabulary</div><h2>高频词汇与易混词</h2><p class="sub">按语义功能归类，优先记忆搭配，不孤立背单词。</p></div></div>
+    <div class="vocab-grid">
+      <div class="vocab searchable">
+        <h3>A. 发展、促进、推动</h3>
+        <table><tr><th>词汇</th><th>常用搭配</th></tr>
+          <tr><td>promote</td><td>promote economic development</td></tr>
+          <tr><td>advance</td><td>advance modernization / goals</td></tr>
+          <tr><td>boost</td><td>boost economic growth</td></tr>
+          <tr><td>facilitate</td><td>facilitate communication</td></tr>
+          <tr><td>foster</td><td>foster innovation</td></tr>
+          <tr><td>enhance</td><td>enhance efficiency</td></tr>
+          <tr><td>strengthen</td><td>strengthen cooperation</td></tr>
+          <tr><td>contribute to</td><td>contribute to development</td></tr>
+        </table>
+        <p>区分：promote 促进；advance 推进；boost 提振；foster 培育；enhance 提高。</p>
+      </div>
+      <div class="vocab searchable">
+        <h3>B. 珍贵、重要、独特</h3>
+        <table><tr><th>词汇</th><th>常用搭配</th></tr>
+          <tr><td>precious</td><td>precious spiritual treasure</td></tr>
+          <tr><td>valuable</td><td>valuable experience</td></tr>
+          <tr><td>priceless</td><td>priceless cultural heritage</td></tr>
+          <tr><td>vital</td><td>play a vital role</td></tr>
+          <tr><td>essential</td><td>essential foundation</td></tr>
+          <tr><td>significant</td><td>significant contribution</td></tr>
+          <tr><td>distinctive</td><td>distinctive features</td></tr>
+          <tr><td>unique</td><td>unique advantages</td></tr>
+        </table>
+        <p><b>易混：</b>precise = 精确的；precious = 珍贵的。vital = 至关重要的；valuable = 有价值的。</p>
+      </div>
+      <div class="vocab searchable">
+        <h3>C. 保护、保存、传承</h3>
+        <table><tr><th>词汇</th><th>常用搭配</th></tr>
+          <tr><td>protect</td><td>protect the environment</td></tr>
+          <tr><td>preserve</td><td>preserve historical sites</td></tr>
+          <tr><td>conserve</td><td>conserve natural resources</td></tr>
+          <tr><td>maintain</td><td>maintain ecological balance</td></tr>
+          <tr><td>safeguard</td><td>safeguard national security</td></tr>
+          <tr><td>inherit</td><td>inherit traditional culture</td></tr>
+          <tr><td>pass down</td><td>pass down traditional skills</td></tr>
+          <tr><td>carry forward</td><td>carry forward the spirit</td></tr>
+        </table>
+        <p><b>易混：</b>preserve = 保存、保护；reserve = 预留；conserve = 保护、节约资源。</p>
+      </div>
+      <div class="vocab searchable">
+        <h3>D. 展现、说明、证明</h3>
+        <table><tr><th>词汇</th><th>常用搭配</th></tr>
+          <tr><td>demonstrate</td><td>demonstrate unique advantages</td></tr>
+          <tr><td>illustrate</td><td>illustrate the importance</td></tr>
+          <tr><td>manifest</td><td>manifest itself in daily life</td></tr>
+          <tr><td>reveal</td><td>reveal the underlying reasons</td></tr>
+          <tr><td>reflect</td><td>reflect cultural confidence</td></tr>
+          <tr><td>embody</td><td>embody the national spirit</td></tr>
+          <tr><td>exhibit</td><td>exhibit remarkable features</td></tr>
+          <tr><td>proclaim</td><td>proclaim independence</td></tr>
+        </table>
+        <p>demonstrate 通过事实证明；illustrate 阐明；manifest 显现；reflect 反映；embody 体现；proclaim 正式宣告。</p>
+      </div>
+      <div class="vocab searchable">
+        <h3>E. 经济、产业、运输</h3>
+        <table><tr><th>词汇</th><th>含义与区分</th></tr>
+          <tr><td>goods</td><td>货物、商品（广义）</td></tr>
+          <tr><td>cargo</td><td>运输中的货物</td></tr>
+          <tr><td>crops</td><td>农作物</td></tr>
+          <tr><td>commodities</td><td>商品、大宗商品</td></tr>
+          <tr><td>transport costs</td><td>运输成本</td></tr>
+          <tr><td>market share</td><td>市场份额</td></tr>
+          <tr><td>market size</td><td>市场规模</td></tr>
+          <tr><td>capacity</td><td>产能、能力</td></tr>
+          <tr><td>industrial chain</td><td>产业链</td></tr>
+          <tr><td>supply chain</td><td>供应链</td></tr>
+        </table>
+        <p>记住：transport costs ≠ transport losses；market share ≠ market size。</p>
+      </div>
+      <div class="vocab searchable">
+        <h3>F. 环境与能源</h3>
+        <table><tr><th>中文</th><th>英文</th></tr>
+          <tr><td>生态保护</td><td>ecological conservation</td></tr>
+          <tr><td>野生动物</td><td>wildlife</td></tr>
+          <tr><td>可再生能源</td><td>renewable energy</td></tr>
+          <tr><td>清洁能源</td><td>clean energy</td></tr>
+          <tr><td>能源转型</td><td>energy transition</td></tr>
+          <tr><td>能源结构</td><td>energy mix</td></tr>
+          <tr><td>碳排放</td><td>carbon emissions</td></tr>
+          <tr><td>碳达峰</td><td>carbon peaking</td></tr>
+          <tr><td>碳中和</td><td>carbon neutrality</td></tr>
+          <tr><td>储能</td><td>energy storage</td></tr>
+          <tr><td>气候治理</td><td>climate governance</td></tr>
+        </table>
+        <p>weather = 天气；climate = 气候。不要把 climate governance 写成 weather management。</p>
+      </div>
+    </div>
+    <div class="card searchable">
+      <h3>G. 高频近义词：一眼区分</h3>
+      <table>
+        <tr><th>词组</th><th>区别</th><th>记忆例子</th></tr>
+        <tr><td>popular / popularity / prevalent / prevail</td><td>受欢迎的 / 受欢迎程度 / 普遍的 / 盛行、占优势</td><td>gain popularity；be prevalent；prevail in...</td></tr>
+        <tr><td>impact / influence / effect</td><td>影响（名词）；影响（名词/动词）；效果、影响</td><td>impact on；influence A；the effect of A on B</td></tr>
+        <tr><td>protect / preserve / conserve</td><td>保护；保存；保护并节约资源</td><td>protect wildlife；preserve sites；conserve energy</td></tr>
+        <tr><td>unique / distinctive</td><td>独特、独一无二；有鲜明特征</td><td>unique advantages；distinctive features</td></tr>
+        <tr><td>weather / climate</td><td>天气；气候</td><td>weather forecast；climate change</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="patterns">
+    <div class="section-head"><div><div class="kicker">05 · Sentence Patterns</div><h2>高频句型库</h2><p class="sub">将中文常见表达转化为可以直接调用的英文结构。</p></div><button class="btn" onclick="copyBlock('pattern-list')">复制句型表</button></div>
+    <div class="card" id="pattern-list">
+      <div class="phrase-list">
+        <div class="phrase"><b>be hailed as...</b>被誉为……</div>
+        <div class="phrase"><b>be located in...</b>位于……</div>
+        <div class="phrase"><b>have a total length of...</b>全长……</div>
+        <div class="phrase"><b>attach great importance to...</b>高度重视……</div>
+        <div class="phrase"><b>take/adopt a series of measures</b>采取一系列措施</div>
+        <div class="phrase"><b>with the development of...</b>随着……的发展</div>
+        <div class="phrase"><b>in the process of...</b>在……过程中</div>
+        <div class="phrase"><b>not only...but also...</b>不仅……而且……</div>
+        <div class="phrase"><b>play an important role in...</b>在……中发挥重要作用</div>
+        <div class="phrase"><b>provide strong support for...</b>为……提供有力支持</div>
+        <div class="phrase"><b>inject new vitality into...</b>为……注入新活力</div>
+        <div class="phrase"><b>gain popularity</b>逐渐受到欢迎</div>
+        <div class="phrase"><b>promote the deep integration of...</b>促进……深度融合</div>
+        <div class="phrase"><b>lay a solid foundation for...</b>为……奠定坚实基础</div>
+        <div class="phrase"><b>contribute to doing...</b>为做……作出贡献</div>
+        <div class="phrase"><b>make relentless efforts to...</b>为……不懈努力</div>
+        <div class="phrase"><b>reduce the impact of A on B</b>减少 A 对 B 的影响</div>
+        <div class="phrase"><b>strengthen the links between A and B</b>加强 A 与 B 的联系</div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>分词结构：补充结果或伴随信息</h3>
+        <p><b>..., injecting new vitality into...</b></p>
+        <p class="sub">……，为……注入新活力。</p>
+        <p><b>..., providing strong support for...</b></p>
+        <p class="sub">……，为……提供有力支持。</p>
+      </div>
+      <div class="card">
+        <h3>while 结构：表达同时进行或对照</h3>
+        <p><b>While preserving traditional practices, TCM integrates modern technology.</b></p>
+        <p class="sub">在保留传统实践的同时，中医药融入现代技术。</p>
+        <p><b>While promoting development, attention should be paid to protection.</b></p>
+        <p class="sub">在促进发展的同时，也应重视保护。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="predictions">
+    <div class="section-head"><div><div class="kicker">05 · Topic Forecast</div><h2>2026年12月三大优先准备主题</h2><p class="sub">结合八篇预测范文的选题分布与政策热点作出的复习判断，不代表命题保证。</p></div></div>
+
+    <article class="prediction searchable">
+      <div class="pred-top"><div><span class="tag blue">预测 01</span><h3>人工智能与数字经济</h3></div><span class="tag green">优先准备</span></div>
+      <div class="pred-body">
+        <p>关注人工智能与实体经济融合、智能制造、数字化转型及数据安全。该主题能够覆盖科技创新、产业升级和社会治理等表达。</p>
+        <h4>重点词汇</h4>
+        <div class="wordchips">
+          <span class="word"><b>artificial intelligence</b>人工智能</span><span class="word"><b>digital economy</b>数字经济</span>
+          <span class="word"><b>embodied AI</b>具身智能</span><span class="word"><b>intelligent manufacturing</b>智能制造</span>
+          <span class="word"><b>digital transformation</b>数字化转型</span><span class="word"><b>real economy</b>实体经济</span>
+          <span class="word"><b>technological innovation</b>技术创新</span><span class="word"><b>data security</b>数据安全</span>
+          <span class="word"><b>personal privacy</b>个人隐私</span><span class="word"><b>production efficiency</b>生产效率</span>
+        </div>
+        <h4>难句练习</h4>
+        <div class="examples">
+          <div class="example"><div class="cn">人工智能正在深刻改变人们的生产方式和生活方式。</div><div class="en">Artificial intelligence is profoundly transforming the way people work and live.</div></div>
+          <div class="example"><div class="cn">推动人工智能与实体经济深度融合，有助于培育新的经济增长点。</div><div class="en">Promoting the deep integration of artificial intelligence with the real economy helps foster new drivers of economic growth.</div></div>
+          <div class="example"><div class="cn">在推动技术创新的同时，还必须加强数据安全和个人隐私保护。</div><div class="en">While promoting technological innovation, it is also essential to strengthen data security and protect personal privacy.</div></div>
+          <div class="example"><div class="cn">数字技术的广泛应用为公共服务和社会治理提供了新的解决方案。</div><div class="en">The widespread application of digital technologies has provided new solutions for public services and social governance.</div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="prediction searchable">
+      <div class="pred-top"><div><span class="tag blue">预测 02</span><h3>绿色低碳发展与能源转型</h3></div><span class="tag green">优先准备</span></div>
+      <div class="pred-body">
+        <p>关注能源结构调整、可再生能源、储能、氢能以及碳达峰碳中和。你已练习过光伏和海洋生态，相关词汇可以直接迁移。</p>
+        <h4>重点词汇</h4>
+        <div class="wordchips">
+          <span class="word"><b>green and low-carbon development</b>绿色低碳发展</span><span class="word"><b>green transition</b>绿色转型</span>
+          <span class="word"><b>energy transition</b>能源转型</span><span class="word"><b>carbon peaking</b>碳达峰</span>
+          <span class="word"><b>carbon neutrality</b>碳中和</span><span class="word"><b>renewable energy</b>可再生能源</span>
+          <span class="word"><b>hydrogen energy</b>氢能</span><span class="word"><b>energy storage</b>储能</span>
+          <span class="word"><b>energy efficiency</b>能源利用效率</span><span class="word"><b>greenhouse gas emissions</b>温室气体排放</span>
+        </div>
+        <h4>难句练习</h4>
+        <div class="examples">
+          <div class="example"><div class="cn">绿色低碳转型已成为推动经济高质量发展的重要动力。</div><div class="en">The green and low-carbon transition has become an important driving force for high-quality economic development.</div></div>
+          <div class="example"><div class="cn">加快能源结构调整，大力发展风能、太阳能和氢能，是实现能源转型的重要途径。</div><div class="en">Accelerating the adjustment of the energy mix and vigorously developing wind, solar and hydrogen energy are important ways to achieve energy transition.</div></div>
+          <div class="example"><div class="cn">储能技术能够提高可再生能源的利用效率，增强电力系统的稳定性和灵活性。</div><div class="en">Energy storage technologies can improve the utilization of renewable energy and enhance the stability and flexibility of the power system.</div></div>
+          <div class="example"><div class="cn">实现碳达峰和碳中和，需要政府、企业和公众共同努力。</div><div class="en">Achieving carbon peaking and carbon neutrality requires concerted efforts from governments, businesses and the public.</div></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="prediction searchable">
+      <div class="pred-top"><div><span class="tag blue">预测 03</span><h3>乡村振兴与农业现代化</h3></div><span class="tag green">优先准备</span></div>
+      <div class="pred-body">
+        <p>关注农业科技、粮食安全、农村基础设施、特色产业和城乡融合。作为八篇范文之外的补充方向，适合提前建立基础词汇。</p>
+        <h4>重点词汇</h4>
+        <div class="wordchips">
+          <span class="word"><b>rural revitalization</b>乡村振兴</span><span class="word"><b>agricultural modernization</b>农业现代化</span>
+          <span class="word"><b>food security</b>粮食安全</span><span class="word"><b>agricultural mechanization</b>农业机械化</span>
+          <span class="word"><b>rural infrastructure</b>农村基础设施</span><span class="word"><b>public services</b>公共服务</span>
+          <span class="word"><b>specialty industries</b>特色产业</span><span class="word"><b>farmers' income</b>农民收入</span>
+          <span class="word"><b>high-standard farmland</b>高标准农田</span><span class="word"><b>integrated urban-rural development</b>城乡融合发展</span>
+        </div>
+        <h4>难句练习</h4>
+        <div class="examples">
+          <div class="example"><div class="cn">乡村振兴是推进中国式现代化的重要组成部分。</div><div class="en">Rural revitalization is an important part of advancing Chinese modernization.</div></div>
+          <div class="example"><div class="cn">通过改善基础设施、发展特色产业和完善公共服务，农村地区正焕发新的活力。</div><div class="en">By improving infrastructure, developing specialty industries and enhancing public services, rural areas are gaining new vitality.</div></div>
+          <div class="example"><div class="cn">农业科技创新和机械化水平的提高，为保障国家粮食安全提供了有力支撑。</div><div class="en">Advances in agricultural science and technology and improvements in mechanization provide strong support for safeguarding national food security.</div></div>
+          <div class="example"><div class="cn">在促进农业发展的同时，还应注重生态环境保护和农民收入的持续增长。</div><div class="en">While promoting agricultural development, attention should also be paid to ecological protection and sustained growth in farmers' incomes.</div></div>
+        </div>
+      </div>
+    </article>
+
+    <div class="card">
+      <h3>补充关注方向</h3>
+      <table>
+        <tr><th>主题</th><th>建议掌握的词汇</th></tr>
+        <tr><td>低空经济</td><td>low-altitude economy · unmanned aerial vehicles · airspace management</td></tr>
+        <tr><td>文化遗产与非遗保护</td><td>cultural heritage · intangible cultural heritage · inheritance · preservation</td></tr>
+        <tr><td>海洋强国与深海探索</td><td>maritime power · deep-sea exploration · marine resources · oceanographic research</td></tr>
+      </table>
+      <details><summary>查看预测依据与边界</summary>
+        <p>预测依据：用户提供的八篇范文选题分布，以及前一版整理中引用的2026年政策热点。主题判断属于复习优先级建议，不是对真实考题的确定性预测。官方政策参考：<a href="https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260305/9a66991969a5454d99efe5e8f40fa976.html" target="_blank" rel="noopener">2026年政府工作相关信息</a>；<a href="https://english.www.gov.cn/policies/latestreleases/202602/03/content_WS6981dce7c6d00ca5f9a08e65.html" target="_blank" rel="noopener">农业农村政策信息</a>。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <div class="section-head"><div><div class="kicker">07 · Translation Check</div><h2>六道翻译易混词自测</h2><p class="sub">完成后提交，查看答案与简要解析。</p></div></div>
+    <div class="card" id="quiz-card">
+      <form id="quiz-form">
+        <div class="quiz-q"><h4>1. “被誉为世纪工程”最自然的表达是：</h4>
+          <label class="option"><input type="radio" name="q1" value="a">be precise as the project of century</label>
+          <label class="option"><input type="radio" name="q1" value="b">be hailed as the project of the century</label>
+          <label class="option"><input type="radio" name="q1" value="c">be prevalent as a century project</label>
+          <div class="feedback" data-feedback="q1"></div>
+        </div>
+        <div class="quiz-q"><h4>2. “减少施工对野生动物的影响”正确表达是：</h4>
+          <label class="option"><input type="radio" name="q2" value="a">reduce the influence to wild animals</label>
+          <label class="option"><input type="radio" name="q2" value="b">reduce the impact of construction on wildlife</label>
+          <label class="option"><input type="radio" name="q2" value="c">decrease the loss of wildlife</label>
+          <div class="feedback" data-feedback="q2"></div>
+        </div>
+        <div class="quiz-q"><h4>3. “红色旅游逐渐兴起”正确表达是：</h4>
+          <label class="option"><input type="radio" name="q3" value="a">Red tourism has gradually gained popularity.</label>
+          <label class="option"><input type="radio" name="q3" value="b">Red tourism has gradually prevailed popularity.</label>
+          <label class="option"><input type="radio" name="q3" value="c">Red tourism has been caused generally.</label>
