@@ -38,3 +38,14 @@ node --test tests/*.test.mjs
 站内使用 4096 × 2048 像素派生纹理，以兼顾网页加载效率与三维球面显示清晰度。
 
 本地 Three.js 和 OrbitControls 使用 r169，随仓库提供 [MIT 许可](public/vendor/THREE-LICENSE.txt)。
+
+## English learning · CET-6
+
+The two standalone study pages are published under the same GitHub Pages project site, with separate entry points:
+
+- [English Learning Hub](https://sss-sks.github.io/mars-thermal-site/english-learning/)
+- [CET-6 Vocabulary Study](https://sss-sks.github.io/mars-thermal-site/english-learning/vocabulary/)
+- [CET-6 Writing & Translation](https://sss-sks.github.io/mars-thermal-site/english-learning/writing-translation/)
+
+The original HTML files and the structured corpus are archived in the private `english-learning-corpus` branch of [research-modeling-skills](https://github.com/SSS-SKS/research-modeling-skills/tree/english-learning-corpus/english-learning-corpus).
+
