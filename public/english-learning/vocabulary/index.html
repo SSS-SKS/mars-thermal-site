@@ -60,7 +60,6 @@ a:hover{text-decoration:underline}
 .ipa{font-size:12px;color:#718096;margin:7px 0 8px;font-family:"Times New Roman",serif}
 .ipa-block{display:flex;flex-wrap:wrap;gap:7px 14px;align-items:center;margin:8px 0 10px;padding:9px 11px;background:#f7f9fc;border:1px solid #e8edf4;border-radius:10px}
 .ipa-line{display:flex;align-items:baseline;gap:7px;min-width:0}
-.ipa-label{font-family:Inter,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:10px;font-weight:800;letter-spacing:.45px;color:#66758a;white-space:nowrap}
 .ipa-symbol{font-family:"Doulos SIL","Charis SIL","Noto Sans","Segoe UI Symbol","Times New Roman",serif;font-size:16px;line-height:1.45;font-weight:600;letter-spacing:.1px;color:#243b59;overflow-wrap:anywhere}
 .ipa-empty{font-size:11px;color:#9a6b32;margin:7px 0 9px}
 .ipa-block.compact{margin:4px 0 0;padding:5px 7px;gap:4px 9px;background:#fafbfd}
@@ -694,7 +693,7 @@ a:hover{text-decoration:underline}
 
   <div class="source-note">
     <strong>词库范围与资料口径</strong><br>
-    官方考试大纲页面列有《全国大学英语四、六级考试大纲（2016年修订版）》。清华大学出版社 2024 年版《大学英语六级考试大纲词汇详解》说明其依据该大纲，收录近 6500 个词汇、约 1200 个词组。当前在线数字词库来自公开 GitHub 项目，仓库 README 标注六级词条 5651 个，并提供词典音标、释义、短语、同近义词和派生关系。本学习系统统一采用词库明确标注的英式音标（BrE / UK）。只显示词库明确提供的英式音标；没有英式音标时直接留空，不显示占位文字，也不以其他口音或猜测补齐。两者统计口径不完全相同；本页面将 5651 标注为“公开数字词库词条数”，不将其等同于官方大纲近 6500 词。<br><br>
+    官方考试大纲页面列有《全国大学英语四、六级考试大纲（2016年修订版）》。清华大学出版社 2024 年版《大学英语六级考试大纲词汇详解》说明其依据该大纲，收录近 6500 个词汇、约 1200 个词组。当前在线数字词库来自公开 GitHub 项目，仓库 README 标注六级词条 5651 个，并提供词典音标、释义、短语、同近义词和派生关系。本学习系统仅显示词库明确提供的英式音标；没有音标数据时直接留空，不显示占位文字，也不以其他口音或猜测补齐。两者统计口径不完全相同；本页面将 5651 标注为“公开数字词库词条数”，不将其等同于官方大纲近 6500 词。<br><br>
     官方大纲目录：<a href="https://cet.neea.edu.cn/html1/folder/16113/1588-1.htm" target="_blank" rel="noopener">中国教育考试网</a>　
     出版社词汇手册：<a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_10670801.html" target="_blank" rel="noopener">清华大学出版社</a><br>
     在线词库及其 BSD 3-Clause 许可：<a href="https://github.com/KyleBing/english-vocabulary" target="_blank" rel="noopener">KyleBing/english-vocabulary</a>　
@@ -1030,7 +1029,7 @@ function ipaFor(item,compact=false,showMissing=false){
   if(!item)return "";
   const uk=normalizeIPA(item.uk);
   if(!uk)return "";
-  return '<div class="ipa-block'+(compact?' compact':'')+'"><div class="ipa-line"><span class="ipa-label">BrE</span><span class="ipa-symbol">/'+esc(uk)+'/</span></div></div>';
+  return '<div class="ipa-block'+(compact?' compact':'')+'"><div class="ipa-line"><span class="ipa-symbol">/'+esc(uk)+'/</span></div></div>';
 }
 function ipaForFocus(f,item){
   if(!hasBritishIPA(item))return "";
@@ -1043,7 +1042,7 @@ function ipaInline(word){
   const item=wordMap.get(norm(word));
   if(!hasBritishIPA(item)) return "";
   const uk=normalizeIPA(item.uk);
-  return '<small class="ipa-inline">BrE /'+esc(uk)+'/</small>';
+  return '<small class="ipa-inline">/'+esc(uk)+'/</small>';
 }
 function focusSearchText(f,item){
   return [f.raw,f.word,f.note,meaningFor(item),...(item?.phrases||[]).map(p=>p.en+" "+p.zh)].join(" ").toLowerCase();
