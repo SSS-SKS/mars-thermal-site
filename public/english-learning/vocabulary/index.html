@@ -318,7 +318,7 @@ a:hover{text-decoration:underline}
       <div class="section-box">
         <h3>高频语义辨析组</h3>
         <p class="sub">优先掌握写作、翻译和阅读中最容易混用的表达。</p>
-        <div class="toolbar"><div class="search"><input id="synCuratedSearch" placeholder="搜索辨析组或其中的单词…"></div></div>
+        <div class="toolbar"><div class="search"><input id="synCuratedSearch" placeholder="搜索辨析组或其中的单词…"></div><span class="conf-count" id="synCuratedCount">51 组</span></div>
         <div class="grid" id="curatedSynGrid"></div>
       </div>
       <div class="section-box">
@@ -1103,6 +1103,8 @@ function renderCuratedSynonyms(){
     <article class="card syn-card"><h3>${esc(g.title)}</h3>
     <div class="mini-list">${g.items.map(x=>`<div class="mini-row"><div><strong>${esc(x[0])}</strong>${ipaInline(x[0])}</div><span>${esc(x[1])}</span></div>`).join("")}</div>
     <p class="distinction">${esc(g.note)}</p></article>`).join("")||'<div class="empty">没有匹配的近义词组。</div>';
+  const count=document.getElementById("synCuratedCount");
+  if(count)count.textContent=list.length+" 组";
 }
 function renderSynonyms(){
   renderCuratedSynonyms();
