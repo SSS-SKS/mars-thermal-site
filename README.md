@@ -2,7 +2,16 @@
 
 面向答辩评审的行星科学专题网站。网站保留原始 HTML 的科研数据、计算结果、图表逻辑、章节结构与参考文献，仅对交互式三维温度剖切的表面纹理、观察范围和渲染稳定性作工程化改进。
 
-[打开 GitHub Pages 站点](https://sss-sks.github.io/mars-thermal-site/)
+## 站点导航
+
+| 页面 | 维护位置 |
+| --- | --- |
+| [火星三维展示](https://sss-sks.github.io/mars-thermal-site/) | 修改 [科研输入](source/mars-source.html) 后重建 |
+| [英语学习总览](https://sss-sks.github.io/mars-thermal-site/english-learning/) | [入口页](public/english-learning/index.html) |
+| [六级词汇](https://sss-sks.github.io/mars-thermal-site/english-learning/vocabulary/) | [词汇页](public/english-learning/vocabulary/index.html) |
+| [写作与翻译](https://sss-sks.github.io/mars-thermal-site/english-learning/writing-translation/) | [练习页](public/english-learning/writing-translation/index.html) |
+
+GitHub Pages 发布整个 `public/` 目录。英语页面独立维护，使用相对链接以保留项目路径。只发布可公开的学习材料。修改英语页面后运行 `node --test tests/*.test.mjs`，无需重建火星页面。
 
 ## 仓库结构
 
