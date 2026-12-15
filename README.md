@@ -1,8 +1,19 @@
-# 火星内部热演化与磁环境热状态分析
+# 火星内部热演化与磁环境
 
-面向答辩评审的行星科学专题网站。网站保留原始 HTML 的科研数据、计算结果、图表逻辑、章节结构与参考文献，仅对交互式三维温度剖切的表面纹理、观察范围和渲染稳定性作工程化改进。
+[打开火星三维交互站](https://sss-sks.github.io/mars-thermal-site/) · [科研网页源文件](source/mars-source.html) · [构建脚本](scripts/build-mars-page.mjs) · [回归测试](tests/conservation.test.mjs)
 
-[打开 GitHub Pages 站点](https://sss-sks.github.io/mars-thermal-site/)
+网站展示火星内部温度剖面及热演化研究。通过交互式三维剖切查看内部温度分布，结合研究章节、图表和参考文献理解计算依据。
+
+## 页面与源码
+
+| 页面 | 在线浏览 | 仓库文件 |
+| --- | --- | --- |
+| 火星专题 | [三维剖切与研究正文](https://sss-sks.github.io/mars-thermal-site/) | [生成页面](public/mars.html) |
+| 英语学习 | [学习总览](https://sss-sks.github.io/mars-thermal-site/english-learning/) | [导航页](public/english-learning/index.html) |
+| 六级词汇 | [词汇与辨析](https://sss-sks.github.io/mars-thermal-site/english-learning/vocabulary/) | [词汇页面](public/english-learning/vocabulary/index.html) |
+| 作文与翻译 | [写作与翻译练习](https://sss-sks.github.io/mars-thermal-site/english-learning/writing-translation/) | [写作页面](public/english-learning/writing-translation/index.html) |
+
+英语学习页位于独立子目录。更新词汇或作文时直接维护相应页面，火星专题的构建脚本只处理科研页面。
 
 ## 仓库结构
 
@@ -38,14 +49,3 @@ node --test tests/*.test.mjs
 站内使用 4096 × 2048 像素派生纹理，以兼顾网页加载效率与三维球面显示清晰度。
 
 本地 Three.js 和 OrbitControls 使用 r169，随仓库提供 [MIT 许可](public/vendor/THREE-LICENSE.txt)。
-
-## English learning · CET-6
-
-The two standalone study pages are published under the same GitHub Pages project site, with separate entry points:
-
-- [English Learning Hub](https://sss-sks.github.io/mars-thermal-site/english-learning/)
-- [CET-6 Vocabulary Study](https://sss-sks.github.io/mars-thermal-site/english-learning/vocabulary/)
-- [CET-6 Writing & Translation](https://sss-sks.github.io/mars-thermal-site/english-learning/writing-translation/)
-
-The original HTML files and the structured corpus are archived in the private `english-learning-corpus` branch of [research-modeling-skills](https://github.com/SSS-SKS/research-modeling-skills/tree/english-learning-corpus/english-learning-corpus).
-
