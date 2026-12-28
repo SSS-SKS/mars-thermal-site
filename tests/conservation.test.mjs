@@ -113,3 +113,14 @@ test('3D cutaway keeps depth-safe double-sided thermal caps', async () => {
   assert.match(built, /polygonOffset: true/);
   assert.match(built, /mesh\.renderOrder = 2/);
 });
+
+test('both caps and layer curves meet the two cut meridians', async () => {
+  const built = await readFile(builtUrl, 'utf8');
+  assert.ok(built.includes('SphereGeometry(1, 192, 160, Math.PI / 2, Math.PI * 1.5'));
+  for (const angle of ['Math.PI', 'Math.PI / 2']) {
+    assert.ok(built.includes('createCap(' + angle + ');'));
+    assert.ok(built.includes('addBoundaryArc(radius, ' + angle + ', color);'));
+  }
+  assert.ok(!built.includes('createCap(0);'));
+  assert.ok(!built.includes('addWireCircle('));
+});

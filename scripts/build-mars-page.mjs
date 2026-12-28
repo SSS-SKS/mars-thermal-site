@@ -96,6 +96,25 @@ function transformCutaway(document) {
     'stable camera constraints',
   );
 
+  // SphereGeometry uses (-cos(phi), sin(phi)) in XZ. The open quadrant
+  // runs from +Z to -X, while createCap uses (+cos(angle), sin(angle)).
+  srcdoc = replaceRequired(srcdoc, 'createCap(0);', 'createCap(Math.PI);', 'negative X face');
+  srcdoc = replaceRequired(srcdoc, 'addBoundaryArc(radius, 0, color);',
+    'addBoundaryArc(radius, Math.PI, color);', 'negative X boundaries');
+  srcdoc = replaceRequired(srcdoc, 'SphereGeometry(1, 128, 72,',
+    'SphereGeometry(1, 192, 160,', 'match cap and shell latitude samples');
+  // A full circle would cross the removed sector in free space.
+  const wireStart = srcdoc.indexOf('function addWireCircle(');
+  const wireEnd = srcdoc.indexOf('function updateProfile(', wireStart);
+  if (wireStart < 0 || wireEnd < 0) throw new Error('Missing wireframe block');
+  srcdoc = srcdoc.slice(0, wireStart) + `
+  // Mark the common polar edge without shading the temperature field.
+  model.add(new THREE.Mesh(
+    new THREE.CylinderGeometry(0.003,0.003,2,12),
+    new THREE.MeshBasicMaterial({color:0x5a3328,transparent:true,opacity:0.68})
+  ));
+  ` + srcdoc.slice(wireEnd);
+
   const proceduralStart = srcdoc.indexOf('function makeMarsTexture() {');
   const proceduralEndMarker = 'marsTexture.anisotropy = 4;';
   const proceduralEnd = srcdoc.indexOf(proceduralEndMarker, proceduralStart);
@@ -111,7 +130,7 @@ marsTexture.wrapS = THREE.RepeatWrapping;`;
   srcdoc = replaceRequired(
     srcdoc,
     'new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.82, metalness: 0, side: THREE.DoubleSide})',
-    'new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.82, metalness: 0, side: THREE.DoubleSide, depthTest: true, depthWrite: true, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1})',
+    'new THREE.MeshBasicMaterial({vertexColors: true, side: THREE.DoubleSide, depthTest: true, depthWrite: true, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1})',
     'thermal cap material',
   );
   srcdoc = replaceRequired(

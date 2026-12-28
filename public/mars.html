@@ -1489,7 +1489,7 @@ marsTexture.colorSpace = THREE.SRGBColorSpace;
 marsTexture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
 marsTexture.wrapS = THREE.RepeatWrapping;
 
-const shellGeometry = new THREE.SphereGeometry(1, 128, 72, Math.PI / 2, Math.PI * 1.5, 0, Math.PI);
+const shellGeometry = new THREE.SphereGeometry(1, 192, 160, Math.PI / 2, Math.PI * 1.5, 0, Math.PI);
 const shellMaterial = new THREE.MeshPhysicalMaterial({color: 0xffffff, map: marsTexture, transparent: false, roughness: 0.92, metalness: 0.0, side: THREE.DoubleSide, depthWrite: true});
 const shell = new THREE.Mesh(shellGeometry, shellMaterial);
 shell.renderOrder = 0;
@@ -1520,13 +1520,13 @@ function createCap(angle) {
   geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
   geometry.setIndex(indices);
   geometry.computeVertexNormals();
-  const mesh = new THREE.Mesh(geometry, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.82, metalness: 0, side: THREE.DoubleSide, depthTest: true, depthWrite: true, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1}));
+  const mesh = new THREE.Mesh(geometry, new THREE.MeshBasicMaterial({vertexColors: true, side: THREE.DoubleSide, depthTest: true, depthWrite: true, polygonOffset: true, polygonOffsetFactor: -1, polygonOffsetUnits: -1}));
   mesh.userData.radialSegments = radialSegments;
   mesh.renderOrder = 2;
   model.add(mesh);
   capMeshes.push(mesh);
 }
-createCap(0);
+createCap(Math.PI);
 createCap(Math.PI / 2);
 
 function addBoundaryArc(radius, angle, color) {
@@ -1542,22 +1542,17 @@ function addBoundaryArc(radius, angle, color) {
 }
 for (const radius of [RC, RMANTLE, RP]) {
   const color = radius === RMANTLE ? 0x67e8f9 : 0xffffff;
-  addBoundaryArc(radius, 0, color);
+  addBoundaryArc(radius, Math.PI, color);
   addBoundaryArc(radius, Math.PI / 2, color);
 }
 
-function addWireCircle(radius, rotation, color, opacity) {
-  const curve = new THREE.EllipseCurve(0, 0, radius * scale, radius * scale, 0, Math.PI * 2, false, 0);
-  const points = curve.getPoints(180).map(point =&gt; new THREE.Vector3(point.x, point.y, 0));
-  const line = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({color: color, transparent: true, opacity: opacity}));
-  line.rotation.copy(rotation);
-  model.add(line);
-}
-addWireCircle(RP, new THREE.Euler(Math.PI / 2, 0, 0), 0xffffff, 0.46);
-addWireCircle(RMANTLE, new THREE.Euler(0, Math.PI / 2, 0), 0x67e8f9, 0.38);
-addWireCircle(RC, new THREE.Euler(0, 0, 0), 0xffffff, 0.34);
 
-function updateProfile(age) {
+  // Mark the common polar edge without shading the temperature field.
+  model.add(new THREE.Mesh(
+    new THREE.CylinderGeometry(0.003,0.003,2,12),
+    new THREE.MeshBasicMaterial({color:0x5a3328,transparent:true,opacity:0.68})
+  ));
+  function updateProfile(age) {
   const profile = embeddedProfiles[age];
   for (const cap of capMeshes) {
     const position = cap.geometry.getAttribute('position');
