@@ -1,0 +1,24 @@
+/* Presentation only. Preserve scientific figures, canvas sizes and the offline source. */
+@media screen {
+ :root{--nasa-paper:#f5f6f8;--nasa-muted:#536171;--nasa-hairline:#d9e1e9}
+ body .nav{background:#101d2cef;backdrop-filter:blur(18px)}
+ body .nav a:after{background:#eea482}
+ body .hero{background:radial-gradient(ellipse at 82% 46%,#63393270,transparent 40%),linear-gradient(124deg,#0c1625,#172638 60%,#221d28)}
+ body .hero:before{opacity:.36;background-size:52px 52px}
+ body .hero:after{display:none}
+ body .hero h1{letter-spacing:-.025em;line-height:1.2;text-wrap:balance}
+ body .hero p{color:#e1e7ee;line-height:1.86}
+ body .metric .value{color:#193754;letter-spacing:-.02em}
+ body .metric .note,body .metric .label{font-size:13px;line-height:1.55}
+ body .section-head h2{color:#162f49;line-height:1.28;letter-spacing:-.02em}
+ body .eyebrow{color:#995137}
+ body .hero .eyebrow{color:#ffc6a6}
+ body .card,body .figure{border-radius:14px;box-shadow:0 7px 28px #16345508}
+ body .nav a:focus-visible,body button:focus-visible{outline:3px solid #70a9d6;outline-offset:3px}
+ @media(min-width:980px){
+ body .hero{padding-right:36vw}
+ body .hero:after{display:block;position:absolute;content:"";top:50%;right:5vw;transform:translateY(-50%);width:min(27vw,450px);height:auto;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 32%,transparent 14%,#1a101b47 45%,#0a121ff2 76%),url("./assets/mars-viking-mdim21-4096.jpg") 47% 50%/200% 100%;box-shadow:inset 3px 3px 12px #ffcfab77,0 0 88px #e9906226;opacity:1;pointer-events:none;z-index:-1}
+ body .hero h1{font-size:clamp(42px,4.2vw,72px)}
+ }
+ @media(max-width:720px){body .metric{padding:16px 12px}body .hero{min-height:0;padding-block:54px}body .hero h1{font-size:clamp(28px,8vw,40px)}}
+}

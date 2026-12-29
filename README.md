@@ -4,6 +4,8 @@
 
 网站展示火星内部温度剖面及热演化研究。通过交互式三维剖切查看内部温度分布，结合研究章节、图表和参考文献理解计算依据。
 
+[温度剖面速览](https://sss-sks.github.io/SSS-SKS/mars/)　·　[六级学习手册](https://sss-sks.github.io/mars-thermal-site/english-learning/)　·　[全部专题](https://sss-sks.github.io/SSS-SKS/#atlas)
+
 ## 页面与源码
 
 | 页面 | 在线浏览 | 仓库文件 |

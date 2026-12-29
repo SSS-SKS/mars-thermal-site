@@ -34,6 +34,7 @@ jobs:
           for (const page of ['_site/index.html', '_site/mars.html']) {
             let html = await readFile(page, 'utf8');
             html = html
+              .replace('</head>', '<link rel="stylesheet" href="./mars-reading.css"></head>')
               .replaceAll('/vendor/three.module.js', './vendor/three.module.js')
               .replaceAll('/vendor/OrbitControls.js', './vendor/OrbitControls.js')
               .replaceAll('/assets/mars-viking-mdim21-4096.jpg', './assets/mars-viking-mdim21-4096.jpg');

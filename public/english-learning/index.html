@@ -13,12 +13,37 @@ main{max-width:1050px;margin:auto;padding:48px 24px 70px}.hero{padding:36px;bord
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px}.card{display:block;background:white;border:1px solid var(--line);border-radius:18px;padding:25px;text-decoration:none;color:inherit;transition:transform .18s,box-shadow .18s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #17253612}.num{font-size:12px;letter-spacing:1px;color:var(--blue);font-weight:700}.card h2{margin:10px 0 8px;font-size:23px}.card p{margin:0;color:var(--muted);font-size:14px}.open{display:inline-block;margin-top:20px;color:var(--blue);font-weight:700;font-size:13px}
 footer{margin-top:28px;color:var(--muted);font-size:12px}
 </style>
-</head>
+<style>
+@media screen{
+:root{--ink:#172f48;--muted:#526981;--blue:#295d8b;--blue-soft:#e8f1f9;--line:#dae5ef;--bg:#f4f7fa;--shadow:0 6px 24px #25476509}
+body{background:var(--bg);color:var(--ink)}
+.crumbs{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 3px 20px;font:600 13px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+.crumbs a{color:#355a7e;text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.crumbs span{letter-spacing:.12em;font-size:11px;color:#526981}
+body .hero{background:radial-gradient(ellipse at 95% 10%,#416d91 0,transparent 60%),linear-gradient(120deg,#102d4a,#244d70);border-radius:20px;isolation:isolate}
+.hero .eyebrow,.hero .kicker{color:#bee1f5}
+.hero h1{letter-spacing:.01em;text-wrap:balance}
+.hero p{color:#e0edf6}
+.hero .stat{border:0;border-left:2px solid #8dbbdb;border-radius:0;background:none}
+.hero .stat span{color:#e0edf6}
+.hero .status{max-width:245px}
+.nav a,.nav button{min-height:40px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #519bc9;outline-offset:3px}
+@media(max-width:760px){body .hero{padding:25px 19px}.hero .status{position:static;text-align:left;margin-top:14px;max-width:100%}.hero .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero .stat{min-width:0;padding:5px 9px}.hero h1{font-size:26px}.crumbs{padding-bottom:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+}</style><style>
+main{padding-top:32px}.hero{position:relative;overflow:hidden;padding:clamp(26px,5vw,62px)}.hero:after{content:"Aa";position:absolute;right:5%;top:50%;transform:translateY(-53%) rotate(-9deg);font:italic 185px Georgia,serif;color:#d4ecff22;z-index:-1}
+.hero h1{font:500 clamp(34px,5vw,62px)/1.1 Georgia,serif;margin:18px 0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;padding:clamp(22px,3vw,34px);border-top:3px solid var(--tone);--tone:#256691}
+.card+.card{--tone:#247362}.card .num,.card .open{color:var(--tone)}
+.card p{font-size:15px;line-height:1.85;margin-bottom:20px}.card h2{margin:18px 0 12px}.open{margin-top:auto;align-self:flex-start;border-bottom:1px solid currentColor;padding:5px 0}
+footer{font-size:13px}@media(max-width:680px){main{padding:20px 16px}.grid{grid-template-columns:1fr;gap:14px}.hero:after{font-size:120px}.hero h1{font-size:34px}.card h2{font-size:21px}}
+</style></head>
 <body><main>
-<section class="hero"><div class="kicker">ENGLISH LEARNING · CET-6</div><h1>English Learning Hub</h1><p>词汇积累、真题语境、作文表达与翻译训练。两个学习系统独立运行，按主题持续更新。</p></section>
+<div class="crumbs"><a href="https://sss-sks.github.io/SSS-SKS/#atlas">← 萨克斯 · 专题导航</a><span>SSS-SKS　/　STUDY</span></div><section class="hero"><div class="kicker">ENGLISH LEARNING · CET-6</div><h1>English Learning Hub</h1><p>从词义辨析到整句表达，选择今天要练习的内容。</p></section>
 <section class="grid">
-<a class="card" href="./vocabulary/"><div class="num">01 · VOCABULARY</div><h2>六级词汇学习系统</h2><p>A–I 更新词单、322 项重点词、近义辨析、易混词、词根词族、固定搭配与真题语境练习。支持离线优先学习。</p><span class="open">进入词汇系统 →</span></a>
-<a class="card" href="./writing-translation/"><div class="num">02 · WRITING & TRANSLATION</div><h2>作文与翻译学习系统</h2><p>作文精修、翻译纠错、主题词汇、句型归纳、表达迁移与自测训练。</p><span class="open">进入作文翻译系统 →</span></a>
+<a class="card" href="./vocabulary/"><div class="num">01 · VOCABULARY</div><h2>六级词汇学习系统</h2><p>按词根和搭配梳理重点词，在真题语境中辨析近义词与易混词。</p><span class="open">进入词汇系统 →</span></a>
+<a class="card" href="./writing-translation/"><div class="num">02 · WRITING & TRANSLATION</div><h2>作文与翻译学习系统</h2><p>对照原句和修订稿检查用词与句式，再把整理过的表达用到新的翻译和写作练习中。</p><span class="open">进入作文翻译系统 →</span></a>
 </section>
-<footer>Personal CET-6 study workspace · Source pages preserved as standalone HTML.</footer>
+<footer>六级学习手册　/　词汇 · 写作 · 翻译</footer>
 </main></body></html>

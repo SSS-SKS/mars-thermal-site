@@ -145,10 +145,28 @@ mark{background:#fff0bd;padding:0 2px;border-radius:3px}
 }
 
 </style>
-</head>
+<style>
+@media screen{
+:root{--ink:#172f48;--muted:#526981;--blue:#295d8b;--blue-soft:#e8f1f9;--line:#dae5ef;--bg:#f4f7fa;--shadow:0 6px 24px #25476509}
+body{background:var(--bg);color:var(--ink)}
+.crumbs{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 3px 20px;font:600 13px/1.5 "Segoe UI","Microsoft YaHei",sans-serif}
+.crumbs a{color:#355a7e;text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.crumbs span{letter-spacing:.12em;font-size:11px;color:#526981}
+body .hero{background:radial-gradient(ellipse at 95% 10%,#416d91 0,transparent 60%),linear-gradient(120deg,#102d4a,#244d70);border-radius:20px;isolation:isolate}
+.hero .eyebrow,.hero .kicker{color:#bee1f5}
+.hero h1{letter-spacing:.01em;text-wrap:balance}
+.hero p{color:#e0edf6}
+.hero .stat{border:0;border-left:2px solid #8dbbdb;border-radius:0;background:none}
+.hero .stat span{color:#e0edf6}
+.hero .status{max-width:245px}
+.nav a,.nav button{min-height:40px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #519bc9;outline-offset:3px}
+@media(max-width:760px){body .hero{padding:25px 19px}.hero .status{position:static;text-align:left;margin-top:14px;max-width:100%}.hero .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero .stat{min-width:0;padding:5px 9px}.hero h1{font-size:26px}.crumbs{padding-bottom:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+}</style></head>
 <body>
 <div class="wrap">
-  <header class="hero">
+  <div class="crumbs"><a href="../">← 英语学习</a><span>CET-6　/　WRITING</span></div><header class="hero">
     <div class="eyebrow">CET-6 · Translation &amp; Writing</div>
     <h1>六级综合英语学习站</h1>
     <p>翻译校核 · 作文精修 · 易混词辨析 · 句型训练 · 自测复习</p>
